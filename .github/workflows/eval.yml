@@ -1,0 +1,39 @@
+name: EvalGate CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test-and-eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Run demo evaluation and save baseline
+        run: >
+          python -m evalgate run
+          --dataset examples/legal_golden.json
+          --adapter demo
+          --out report.html
+          --json-out run.json
+          --baseline demo_baseline.json
+
+      - name: Regression gate (run vs baseline)
+        run: python -m evalgate gate --report run.json --baseline demo_baseline.json
+
+      - name: Upload evaluation report
+        uses: actions/upload-artifact@v4
+        with:
+          name: evalgate-report
+          path: |
+            report.html
+            run.json

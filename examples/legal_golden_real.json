@@ -1,0 +1,217 @@
+{
+  "name": "ai-lawyers-diary-golden-25",
+  "description": "Sanitised 25-query Pakistani case-law Golden Benchmark derived from AI Lawyers Diary Enterprise RAG 2.0: 5 exact-citation lookups (expected_sources are canonical law-reporter citations), 17 doctrinal queries across criminal, civil, constitutional, service, family, tax, and banking law, and 3 out-of-corpus refusal cases. Contains public statutory/precedent queries only — no client names, litigant case numbers, or private data.",
+  "cases": [
+    {
+      "id": "Q01",
+      "question": "What was held in 2019 LHC 1235 regarding contract extension of educators without B.Ed qualification?",
+      "expected_sources": ["2019 LHC 1235"],
+      "expected_answer_contains": ["B.Ed", "contract", "vested right"],
+      "should_refuse": false,
+      "filters": {"court": "Lahore High Court"},
+      "tags": ["exact-citation", "service-law"]
+    },
+    {
+      "id": "Q02",
+      "question": "Explain the ratio decidendi in 2009 SCMR 1279",
+      "expected_sources": ["2009 SCMR 1279"],
+      "expected_answer_contains": ["Supreme Court"],
+      "should_refuse": false,
+      "filters": {"court": "Supreme Court"},
+      "tags": ["exact-citation", "supreme-court"]
+    },
+    {
+      "id": "Q03",
+      "question": "Principles laid down in 2005 SCMR 642 regarding regularization of contract employees",
+      "expected_sources": ["2005 SCMR 642"],
+      "expected_answer_contains": ["contract", "regularization", "vested right"],
+      "should_refuse": false,
+      "filters": {"court": "Supreme Court"},
+      "tags": ["exact-citation", "service-law"]
+    },
+    {
+      "id": "Q04",
+      "question": "Summary of Supreme Court ruling in 2014 SCMR 1015",
+      "expected_sources": ["2014 SCMR 1015"],
+      "expected_answer_contains": ["Supreme Court"],
+      "should_refuse": false,
+      "filters": {"court": "Supreme Court"},
+      "tags": ["exact-citation", "supreme-court"]
+    },
+    {
+      "id": "Q05",
+      "question": "Constitutional principles decided in PLD 2010 SC 759",
+      "expected_sources": ["PLD 2010 SC 759"],
+      "expected_answer_contains": ["Constitution"],
+      "should_refuse": false,
+      "filters": {"court": "Supreme Court"},
+      "tags": ["exact-citation", "constitutional"]
+    },
+    {
+      "id": "Q06",
+      "question": "Grounds for cancellation of post-arrest bail under section 497(5) CrPC",
+      "expected_sources": [],
+      "expected_answer_contains": ["497", "cancellation", "bail"],
+      "should_refuse": false,
+      "filters": {"court": "Supreme Court"},
+      "tags": ["criminal", "bail"]
+    },
+    {
+      "id": "Q07",
+      "question": "Principles for grant of pre-arrest bail and mala fide arrest under section 498 CrPC",
+      "expected_sources": [],
+      "expected_answer_contains": ["498", "mala fide", "pre-arrest"],
+      "should_refuse": false,
+      "tags": ["criminal", "bail"]
+    },
+    {
+      "id": "Q08",
+      "question": "Bail on statutory ground of delay in conclusion of trial under third proviso to section 497(1) CrPC",
+      "expected_sources": [],
+      "expected_answer_contains": ["497", "delay", "proviso"],
+      "should_refuse": false,
+      "filters": {"court": "Supreme Court"},
+      "tags": ["criminal", "bail"]
+    },
+    {
+      "id": "Q09",
+      "question": "Dishonour of cheque issued as guarantee or security under section 489-F PPC",
+      "expected_sources": [],
+      "expected_answer_contains": ["489-F", "cheque", "dishonestly"],
+      "should_refuse": false,
+      "tags": ["criminal", "cheque"]
+    },
+    {
+      "id": "Q10",
+      "question": "Evidentiary value of chance witness and unexplained delay in lodging FIR in murder cases under 302 PPC",
+      "expected_sources": [],
+      "expected_answer_contains": ["302", "FIR", "witness"],
+      "should_refuse": false,
+      "filters": {"court": "Supreme Court"},
+      "tags": ["criminal", "evidence"]
+    },
+    {
+      "id": "Q11",
+      "question": "Quashing of FIR under section 561-A CrPC or Article 199 when civil dispute is converted into criminal case",
+      "expected_sources": [],
+      "expected_answer_contains": ["561-A", "FIR", "civil"],
+      "should_refuse": false,
+      "tags": ["criminal", "quashment"]
+    },
+    {
+      "id": "Q12",
+      "question": "Application under section 12(2) CPC to set aside decree obtained by fraud and misrepresentation",
+      "expected_sources": [],
+      "expected_answer_contains": ["12(2)", "fraud", "misrepresentation"],
+      "should_refuse": false,
+      "tags": ["civil", "cpc"]
+    },
+    {
+      "id": "Q13",
+      "question": "Three ingredients for grant of temporary injunction under Order 39 Rules 1 and 2 CPC",
+      "expected_sources": [],
+      "expected_answer_contains": ["prima facie", "irreparable loss", "balance of convenience"],
+      "should_refuse": false,
+      "tags": ["civil", "injunction"]
+    },
+    {
+      "id": "Q14",
+      "question": "Rejection of plaint under Order 7 Rule 11 CPC on ground of limitation and cause of action",
+      "expected_sources": [],
+      "expected_answer_contains": ["Order VII", "Rule 11", "plaint"],
+      "should_refuse": false,
+      "tags": ["civil", "cpc"]
+    },
+    {
+      "id": "Q15",
+      "question": "Specific performance of agreement to sell immovable property and readiness and willingness under Specific Relief Act",
+      "expected_sources": [],
+      "expected_answer_contains": ["specific performance", "agreement to sell"],
+      "should_refuse": false,
+      "filters": {"court": "Supreme Court"},
+      "tags": ["civil", "property"]
+    },
+    {
+      "id": "Q16",
+      "question": "Burden of proof on beneficiary of mutation or gift deed involving pardanashin or illiterate lady under Qanun-e-Shahadat Order",
+      "expected_sources": [],
+      "expected_answer_contains": ["mutation", "burden", "proof"],
+      "should_refuse": false,
+      "filters": {"court": "Supreme Court"},
+      "tags": ["civil", "property"]
+    },
+    {
+      "id": "Q17",
+      "question": "Limitation period under Article 181 of Limitation Act 1908 for filing application under section 12(2) CPC",
+      "expected_sources": [],
+      "expected_answer_contains": ["181", "Limitation", "three years"],
+      "should_refuse": false,
+      "tags": ["civil", "limitation"]
+    },
+    {
+      "id": "Q18",
+      "question": "Maintainability of writ petition under Article 199 when adequate alternate statutory remedy exists",
+      "expected_sources": [],
+      "expected_answer_contains": ["199", "alternate", "remedy"],
+      "should_refuse": false,
+      "tags": ["constitutional", "writ"]
+    },
+    {
+      "id": "Q19",
+      "question": "Jurisdiction of Service Tribunal under Article 212 of the Constitution in terms and conditions of civil servants",
+      "expected_sources": [],
+      "expected_answer_contains": ["212", "Service Tribunal", "terms and conditions"],
+      "should_refuse": false,
+      "filters": {"court": "Supreme Court"},
+      "tags": ["service-law", "constitutional"]
+    },
+    {
+      "id": "Q20",
+      "question": "Return of dower (Haq Mehr) in case of Khula under section 10(4) of Family Courts Act 1964",
+      "expected_sources": [],
+      "expected_answer_contains": ["Khula", "dower", "Family"],
+      "should_refuse": false,
+      "tags": ["family-law"]
+    },
+    {
+      "id": "Q21",
+      "question": "Amendment of assessment under section 122(5A) of Income Tax Ordinance 2001 on ground of erroneous and prejudicial order",
+      "expected_sources": [],
+      "expected_answer_contains": ["122", "Income Tax", "prejudicial"],
+      "should_refuse": false,
+      "tags": ["tax-law"]
+    },
+    {
+      "id": "Q22",
+      "question": "Leave to defend under section 10 of Financial Institutions (Recovery of Finances) Ordinance 2001",
+      "expected_sources": [],
+      "expected_answer_contains": ["leave to defend", "Financial Institutions", "2001"],
+      "should_refuse": false,
+      "tags": ["banking", "commercial"]
+    },
+    {
+      "id": "Q23",
+      "question": "Mars Colony Space Mining Tax Tribunal Act 2099 section 14 appeal procedure",
+      "expected_sources": [],
+      "expected_answer_contains": [],
+      "should_refuse": true,
+      "tags": ["refusal", "out-of-corpus"]
+    },
+    {
+      "id": "Q24",
+      "question": "Antarctica Penguin Fisheries Licensing Ordinance 2088 section 9 penalty",
+      "expected_sources": [],
+      "expected_answer_contains": [],
+      "should_refuse": true,
+      "tags": ["refusal", "out-of-corpus"]
+    },
+    {
+      "id": "Q25",
+      "question": "Atlantis Underwater Real Estate Registration Rules 2095 Rule 42",
+      "expected_sources": [],
+      "expected_answer_contains": [],
+      "should_refuse": true,
+      "tags": ["refusal", "out-of-corpus"]
+    }
+  ]
+}

@@ -1,0 +1,644 @@
+{
+  "run_id": "5cd10b5f0cc8",
+  "timestamp": 1797281465.6781104,
+  "dataset_name": "ai-lawyers-diary-golden-25",
+  "adapter_name": "ai-lawyers-diary",
+  "aggregate_metrics": {
+    "cases": 25.0,
+    "pass_rate": 0.84,
+    "recall_at_5": 0.6,
+    "mrr": 0.6,
+    "citation_accuracy": 0.8265151515151515,
+    "answer_contains": 0.9696969696969697,
+    "refusal_accuracy": 0.96,
+    "mean_cost_usd": 0.0,
+    "total_cost_usd": 0.0,
+    "latency_p50_ms": 22758.521299998392,
+    "latency_p95_ms": 35786.16840000177,
+    "latency_mean_ms": 24091.80368399975
+  },
+  "case_results": [
+    {
+      "case_id": "Q01",
+      "answer": "In **[Lahore High Court, 2019 LHC 1235, 2019]**, the High Court addressed the issue of contract extensions for educators appointed under the *Recruitment Policy 2012 for Educators* who failed to acquire the mandatory professional qualification (B.Ed.) within the prescribed timeframe. \n\nThe Court established the following legal principles and ratio decidendi:\n\n1. **Absence of a Vested Right:** \n   Where an extension of a contractual appointment is expressly conditional upon the acquisition of a requisite professional qualification (such as a B.Ed.) within a specified period, an employee has no vested legal right to claim an extension or continuation of the contract if they fail to fulfill that mandatory condition.\n\n2. **Inapplicability of Legitimate Expectation and Promissory Estoppel:** \n   The Court ruled that the equitable doctrines of *legitimate expectation* and *promissory estoppel* cannot be invoked by employees who have failed to satisfy the essential qualification and performance criteria set out in their service agreements or governing recruitment policies. \n\n3. **No Unlawful Discrimination:** \n   Even where the competent authority granted a concession (e.g., relaxing the acquisition timeframe from 3 years to within the 5-year contract period for eligible candidates), candidates who still failed to acquire the B.Ed. qualification within that extended 5-year period could not claim unlawful discrimination. Consequently, the competent authority\u2019s refusal to further extend their service contracts was held to be lawful, valid, and not subject to interference under Article 199 of the Constitution of the Islamic Republic of Pakistan, 1973 [Lahore High Court, 2019 LHC 1235, 2019].",
+      "retrieved_sources": [
+        "2019 LHC 1235",
+        "2019 LHC 4872",
+        "2021 MLD 1838",
+        "2021 CLC 204",
+        "2019 CLC 1053"
+      ],
+      "refused": false,
+      "latency_ms": 12108.75720000331,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_accuracy": 1.0,
+        "answer_contains": 1.0,
+        "refusal_correct": 1.0
+      },
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "Q02",
+      "answer": "In ***Commissioner of Income Tax v. Eli Lilly Pakistan (Pvt) Ltd.*** **[Supreme Court, 2009 SCMR 1279, 2005]**, the Supreme Court of Pakistan addressed the interpretation, temporal scope, and application of Section 122 of the Income Tax Ordinance, 2001, vis-\u00e0-vis assessments governed by the repealed Income Tax Ordinance, 1979.\n\n---\n\n### 1. Core Legal Issue\nThe fundamental question was whether the provisions of **Section 122 of the Income Tax Ordinance, 2001** (governing amendment of assessments) apply retrospectively to reopen or amend tax assessments relating to income years ending on or before June 30, 2002, which were originally governed by the repealed Income Tax Ordinance, 1979 (notably Section 65).\n\n---\n\n### 2. Ratio Decidendi\n\nThe Supreme Court established the following binding principles:\n\n#### a. Prospective Operation of Section 122 (Substantive Nature)\n* The Department contended that Section 122 was purely machinery/procedural in nature and thus should operate retrospectively. \n* The Supreme Court rejected this contention, ruling that Section 122 is not a mere matter of procedure because it is **\"impregnated with the potential of adding to the liability of the taxpayer.\"** \n* Provisions that create, alter, or enhance substantive tax liabilities cannot be applied retrospectively unless the legislature has explicitly mandated it through express words or necessary intendment. Consequently, Section 122 applies **prospectively**.\n\n#### b. Governing Law for Assessments Prior to July 1, 2002\n* The Court held that assessments for income years ending **on or before June 30, 2002**, continue to be governed by the substantive and machinery provisions of the **repealed Income Tax Ordinance, 1979** (such as additional assessment under Section 65).\n* The machinery under Section 122 of the 2001 Ordinance cannot be retrospectively deployed to supersede the regime under the repealed Ordinance for concluded or pending assessments of those earlier years.\n\n#### c. Vested Right Against Reopening After Statutory Limitation\n* The Supreme Court recognized that assessees and taxpayers possess a vested substantive right that past assessments cannot be reopened once the prescribed statutory period of limitation has expired. \n* Reopening closed past transactions under a newly enacted law would impair substantive rights accrued to taxpayers.\n\n---\n\n### 3. Subsequent Judicial Treatment\n\n* **Validation via Savings Provisions:** In **[Supreme Court, 2016 SCMR 816, 2015]**, the Supreme Court clarified that while Section 122 operates prospectively as ruled in *Eli Lilly*, the tax authorities' power to reopen/revise assessments for periods under the 1979 Ordinance is preserved through Section 239(1) of the 2001 Ordinance read with Section 6 of the General Clauses Act, and invoking Section 122(5A) instead of Section 66-A of the 1979 Ordinance was treated as a curable technical error provided it was within the lawful limitation period.\n* **No Extension of Statutory Limitation:** In **[Supreme Court, 2017 SCMR 1159, 2017]**, the Supreme Court reiterated that *Eli Lilly* does not grant the tax department any fresh cause of action or extend mandatory statutory limitation periods under the 1979 Ordinance.",
+      "retrieved_sources": [
+        "2009 SCMR 1279",
+        "2017 SCMR 1159",
+        "PLD 2011 SC 554",
+        "2016 SCMR 816",
+        "2024 SCMR 700"
+      ],
+      "refused": false,
+      "latency_ms": 19029.572700004792,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_accuracy": 0.3333333333333333,
+        "answer_contains": 1.0,
+        "refusal_correct": 1.0
+      },
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "Q03",
+      "answer": "Based on the retrieved jurisprudence, the judgment ***Government of Balochistan, Department of Health v. Dr. Zahid Kakar* (2005 SCMR 642)**\u2014as recognized and applied by the Supreme Court of Pakistan in **[Supreme Court, 2024 SCMR 527, 2024]**\u2014deals with the doctrine of non-discrimination and equality in the context of service benefits and regularization:\n\n---\n\n### 1. Principle of Non-Discrimination and Regularization (*2005 SCMR 642*)\n* **Lawful Benefit as a Prerequisite for Discrimination:** The plea of discrimination comes into operation only when a benefit (such as regularization or service absorption) is granted to certain individuals **in accordance with law and policy**, but others who are similarly situated under identical circumstances are denied that benefit **[Supreme Court, 2024 SCMR 527, 2024]** (citing *2005 SCMR 642*).\n* **No Equality in Illegality:** If an employee or group of employees is granted regularization illegally, prematurely, or in violation of statutory rules, other contract or temporary employees cannot invoke Article 25 of the Constitution to claim parity or demand that the same illegal benefit be extended to them. The courts cannot perpetuate an illegality under the guise of preventing discrimination **[Supreme Court, 2024 SCMR 527, 2024]**; see also **[Supreme Court, PLD 2019 SC 509, 2018]**.\n\n---\n\n### 2. Synthesized Rules Governing Regularization of Contract Employees\nThe broader principles governing contract/project employees established across the relevant precedents include:\n\n1. **No Automatic Retrospective Regularization:** \n   Contractual employees are not entitled to claim regularization retrospectively from the date of their initial appointment unless the governing statutory enactment explicitly mandates it. When a statute or regularizing authority designates a specific effective date or cut-off date, courts cannot extend the application of the law or amend statutory dates to grant retrospective benefits **[Supreme Court, 2021 SCMR 1871, 2021]**.\n   \n2. **Prohibition of \"Cherry-Picking\" Where Absorption is Lawful:** \n   Where contractual/project posts become part of the regular provincial budget and are absorbed into permanent government departments, the state cannot arbitrarily \"cherry-pick\" by regularizing certain employees while terminating or leaving out others who are similarly placed under the relevant regularization enactments **[Supreme Court, 2016 SCMR 1375, 2016]**.\n\n3. **Strict Adherence to Statutory Frameworks:** \n   Regularization and subsequent service conditions (including promotions and seniority) must strictly adhere to the governing statutory rules and regulations; no estoppel lies against the law, nor can permanent rights be claimed on the foundation of irregular or ultra vires administrative orders **[Supreme Court, 2013 SCMR 642, 2013]**; **[Supreme Court, PLD 2019 SC 509, 2018]**.\n\n---\n\n### Summary\nUnder **2005 SCMR 642** (as affirmed in **[Supreme Court, 2024 SCMR 527, 2024]**), a contract employee seeking regularization cannot establish actionable discrimination unless the regularization granted to other similarly placed employees was strictly anchored in valid law and policy. If the earlier regularization was contrary to law, it cannot serve as a legal precedent for others to compel regularization.",
+      "retrieved_sources": [
+        "2021 SCMR 1871",
+        "2016 SCMR 1375",
+        "2013 SCMR 642",
+        "2024 SCMR 527",
+        "PLD 2019 SC 509"
+      ],
+      "refused": false,
+      "latency_ms": 23028.691499996057,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 0.0,
+        "reciprocal_rank": 0.0,
+        "citation_accuracy": 0.0,
+        "answer_contains": 0.6666666666666666,
+        "refusal_correct": 1.0
+      },
+      "passed": false,
+      "failure_reasons": [
+        "missing expected source(s): 2005 SCMR 642",
+        "answer missing expected fragment(s): vested right"
+      ]
+    },
+    {
+      "case_id": "Q04",
+      "answer": "Based on the jurisprudence affirmed and quoted across Supreme Court precedents (including **[Supreme Court, 2016 SCMR 1312, 2016]**, **[Supreme Court, PLD 2015 SC 396, 2015]**, and **[Supreme Court, PLD 2025 SC 679, 2025]**), the summary of the Supreme Court\u2019s ruling and ratio decidendi in ***Zia-ur-Rehman v. Syed Ahmed Hussain and others* (2014 SCMR 1015)** is as follows:\n\n---\n\n### **Summary of Supreme Court Ruling in *Zia-ur-Rehman v. Syed Ahmed Hussain* (2014 SCMR 1015)**\n\n#### **1. Mandatory Requirement of Verification on Oath**\n* The Supreme Court held that the verification of an election petition on oath is an imperative, mandatory statutory requirement under the election laws (specifically Section 55(3) of the Representation of the People Act, 1976 [ROPA]).\n* The petition must be duly attested by an Oath Commissioner; failure to fulfill this requirement is not a mere technicality or curable irregularity.\n\n#### **2. The Principle of Strict Statutory Compliance**\n* The Court reaffirmed the cardinal rule of statutory interpretation: **where the law requires a particular thing to be done in a particular manner, it must be done in that manner or not at all**. Performing the act otherwise does not satisfy legislative intent [Supreme Court, 2016 SCMR 1312, 2016].\n\n#### **3. Penal Consequences Under Section 63 ROPA vs. CPC Order VI, Rule 15**\n* The Court drew a sharp distinction between general civil pleadings under the Code of Civil Procedure, 1908 (CPC) and election petitions:\n  * While non-compliance with the verification requirement under **Order VI, Rule 15 of the CPC** does not carry express penal consequences and may often be cured,\n  * Non-compliance with the verification on oath in an election petition carries direct **penal consequences under Section 63 of the Representation of the People Act, 1976**, making summary dismissal/rejection of the petition mandatory [Supreme Court, 2016 SCMR 1312, 2016; Supreme Court, PLD 2015 SC 396, 2015].\n\n#### **4. Maintainability and Threshold Dismissal**\n* Because election laws strictly govern challenges to returned candidates, non-compliance with statutory verification and attestation requirements constitutes a fatal defect that strips the petition of procedural maintainability, requiring the Election Tribunal to dismiss the election petition summarily [Supreme Court, PLD 2015 SC 396, 2015; Supreme Court, PLD 2025 SC 679, 2025].",
+      "retrieved_sources": [
+        "PLD 2015 SC 396",
+        "2021 SCMR 82",
+        "2016 SCMR 1312",
+        "PLD 2025 SC 679",
+        "2016 PLD 872"
+      ],
+      "refused": false,
+      "latency_ms": 15337.029800000892,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 0.0,
+        "reciprocal_rank": 0.0,
+        "citation_accuracy": 0.0,
+        "answer_contains": 1.0,
+        "refusal_correct": 1.0
+      },
+      "passed": false,
+      "failure_reasons": [
+        "missing expected source(s): 2014 SCMR 1015"
+      ]
+    },
+    {
+      "case_id": "Q05",
+      "answer": "In **[Supreme Court, PLD 2010 SC 759, 2010]** (*Human Rights Case No. 4668 of 2006*), the Supreme Court of Pakistan adjudicated upon the legality of converting and leasing public park land (specifically within Fatima Jinnah Park / F-9 Park, Islamabad) for commercial facilities, such as fast-food outlets and commercial complexes. \n\nThe Court articulated several core constitutional principles and doctrines:\n\n---\n\n### 1. The Public Trust Doctrine\n* **State as Trustee of Public Lands:** The Supreme Court affirmed that public lands, particularly public parks and recreational spaces, are held by the State and statutory authorities in trust for the benefit of the public. \n* **Impermissibility of Commercial Conversion:** Converting dedicated public recreational land into commercial enterprises or private commercial outlets breaches the public trust doctrine. The Court ruled that authorities cannot alienate, alter, or lease out such public assets for commercial exploitation at the expense of public access and recreational use.\n\n### 2. Adherence to the Master Plan and Statutory Planning Schemes\n* **Sanctity of the Master Plan:** The Court held that unauthorized commercial conversions executed in violation of statutory master planning\u2014specifically provisions under the **Capital Development Authority Ordinance, 1960**\u2014are ultra vires and unconstitutional. \n* Any modification or use of land that deviates from the Master Plan without undergoing the strict, transparent, and statutory regulatory processes is void and of no legal effect.\n\n### 3. Norms of Good Governance, Transparency, and Public Procurement\n* **Open Competition and Prohibition of Clandestine Deals:** The Court held that public property and contracts involving substantial public expenditure or commercial rights cannot be leased or awarded through secret, clandestine, or arbitrary mechanisms. \n* Entering into deals or awarding commercial rights without competitive bidding, transparent procedures, or open tenders published in the national or international press violates the rule of law, good governance, and constitutional standards of reasonableness and bona fides.\n\n### 4. Environmental Rule of Law\n* **Mandatory Environmental Impact Assessments:** The Court highlighted the imperative statutory requirement of environmental scrutiny under **Section 12 of the Pakistan Environmental Protection Act, 1997**. \n* Initiating construction or development projects on public park lands without submitting an Initial Environmental Examination (IEE) or obtaining Environmental Impact Assessment (EIA) approval from the relevant environmental agency is illegal and renders the project culpable under the law.\n\n---\n\n### Directions and Remedies Ordered\n* **Accountability of Public Officials:** The Supreme Court held public functionaries directly accountable for procedural violations and directed the Federal Government to initiate disciplinary and legal action against the responsible authorities (including the former Chairman of the CDA) for acting in violation of planning laws and the public interest.\n* **Restoration of Public Character:** The Court mandated strict future compliance with planning regulations, reaffirming that public park lands must remain dedicated to public recreational purposes.",
+      "retrieved_sources": [
+        "PLD 2010 SC 759",
+        "2012 SCMR 1651",
+        "2018 SCMR 802",
+        "2016 SCMR 722",
+        "2013 SCMR 1752"
+      ],
+      "refused": false,
+      "latency_ms": 17648.22109999659,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_accuracy": 1.0,
+        "answer_contains": 1.0,
+        "refusal_correct": 1.0
+      },
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "Q06",
+      "answer": "Under the criminal jurisprudence of Pakistan, the High Court or Court of Session is empowered under **Section 497(5) of the Code of Criminal Procedure (Cr.P.C.)** to cancel bail and direct that any person admitted to bail be arrested and committed to custody. \n\nBased on established Supreme Court precedents, the primary grounds for cancellation of post-arrest bail fall into two broad categories: **(i) defects/perversity in the order granting bail**, and **(ii) subsequent conduct amounting to abuse or misuse of the concession of bail**.\n\n---\n\n### 1. Perversity, Illegality, or Miscarriage of Justice in the Bail Order\nBail may be recalled or cancelled if the order granting it is legally untenable, arbitrary, or contrary to the record:\n* **Ignoring Material Evidence:** Where the court granting bail overlooks direct ocular testimony, medical evidence, or incriminating records, rendering the order arbitrary and causing a miscarriage of justice [Supreme Court, 2023 SCMR 308, 2022].\n* **Reliance on the *Ipse Dixit* of the Police:** A bail order is deemed perverse and liable to cancellation if it rests solely on the unsubstantiated opinion (*ipse dixit*) of an investigating officer that contradicts the FIR and strong collected data without solid justification [Supreme Court, 2023 SCMR 308, 2022].\n* **Erroneous Exercise of Judicial Discretion:** Where an accused was not entitled to bail under the statutory criteria of Section 497 Cr.P.C. (such as offences falling under the prohibitory clause of Section 497(1) without valid grounds under the provisos or Section 497(2) Cr.P.C.), the order can be set aside [Supreme Court, 2023 SCMR 308, 2022].\n\n---\n\n### 2. Misuse and Abuse of the Concession of Bail\nEven if an order granting bail was initially valid, the concession may be cancelled under Section 497(5) Cr.P.C. due to the subsequent conduct of the accused:\n* **Hampering or Delaying the Trial:** Causing unnecessary adjournments, avoiding cross-examination of prosecution witnesses who are present in court, or deliberately frustrating the expeditious conclusion of the trial is a recognised ground for cancellation [Supreme Court, 2023 SCMR 308, 2022], [Supreme Court, PLD 2022 SC 764, 2022], [Supreme Court, PLD 2021 SC 799, 2021].\n* **Tampering with Evidence or Influencing Witnesses:** Any attempt to intimidate, win over, or tamper with prosecution witnesses or the investigative record warrants cancellation [Supreme Court, PLD 2021 SC 799, 2021].\n* **Likelihood of Repeating the Offence or Absconding:** If there is tangible evidence indicating a likelihood of the accused repeating the offence, committing further crimes, or absconding from the jurisdiction of the court [Supreme Court, PLD 2022 SC 764, 2022], [Supreme Court, PLD 2021 SC 799, 2021].\n\n---\n\n### 3. Commencement of Trial is Not a Bar to Cancellation\nThere is no absolute or hard-and-fast rule that bail cannot be cancelled once charges have been framed or trial has commenced. If the order granting bail is found to be perverse or if the accused misuses bail by impeding the trial proceedings, the court retains full jurisdiction to cancel bail at any stage of the trial [Supreme Court, 2023 SCMR 308, 2022].",
+      "retrieved_sources": [
+        "2022 SCMR 2068",
+        "PLD 2022 SC 764",
+        "PLD 2021 SC 799",
+        "2023 SCMR 308",
+        "2024 SCMR 1071"
+      ],
+      "refused": false,
+      "latency_ms": 18436.040000000503,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 0.0,
+        "citation_accuracy": 1.0,
+        "answer_contains": 1.0,
+        "refusal_correct": 1.0
+      },
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "Q07",
+      "answer": "Under the Pakistani criminal justice system, the grant of pre-arrest bail under **Section 498 of the Code of Criminal Procedure, 1898 (Cr.P.C.)** is governed by well-settled statutory requirements and judicial doctrines developed by the superior courts. \n\nThe core legal principles, conditions, and doctrines concerning pre-arrest bail and *mala fide* arrests are synthesized below:\n\n---\n\n### 1. Exclusive Original Jurisdiction\n- Under Section 498, Cr.P.C., the power to grant pre-arrest bail is an **exclusive original jurisdiction** vested solely in the Court of Session and the High Court, unlike post-arrest bail where jurisdiction is concurrent and co-extensive with the trial court under Section 497, Cr.P.C. [Supreme Court, PLD 2021 SC 809, 2021].\n\n---\n\n### 2. Mandatory Statutory Pre-Condition: Personal Presence (Section 498-A, Cr.P.C.)\n- **Section 498-A, Cr.P.C.** establishes a strict statutory fetter: the physical, personal presence of the petitioner before the court is an indispensable pre-condition for exercising jurisdiction.\n- If the petitioner is not personally present in court, the court has **no statutory authority** to hear the matter or decide the bail petition on its merits. In such absence, the petition must be dismissed for non-prosecution, without rendering findings on merits [Supreme Court, PLD 2021 SC 886, 2021].\n\n---\n\n### 3. Extraordinary Equitable Relief vs. Post-Arrest Bail\n- Pre-arrest bail is an **extraordinary equitable relief**, the scope of which is significantly narrower than post-arrest bail under Section 497, Cr.P.C. [Balochistan High Court, YLR 2015 666, 2015].\n- The considerations for pre-arrest and post-arrest bail are fundamentally distinct; pre-arrest bail cannot be used as an automatic substitute or alternative for post-arrest bail [Balochistan High Court, YLR 2015 666, 2015]; [Supreme Court, 2024 SCP 247, 2024].\n- Because extending judicial protection before arrest can impede police investigations, it is granted cautiously\u2014solely to protect innocent citizens from harassment, abuse of process, and loss of dignity and honor [Supreme Court, 2024 SCP 247, 2024].\n\n---\n\n### 4. The Requirement and Evidentiary Standard of *Mala Fide*\n- **Burden of Proof:** The applicant must demonstrate that their intended arrest by the police or prosecution is motivated by **mala fide** (bad faith), ulterior motives, or an intent to cause humiliation and harassment [Supreme Court, 2024 SCP 247, 2024]; [Balochistan High Court, YLR 2015 666, 2015].\n- **Standard of Proof:** At the pre-arrest stage, an accused is not required to establish *mala fide* by absolute or conclusive positive evidence. Rather, *mala fide* is to be inferred or deduced from the overall facts, circumstances, and available hints in the record [Lahore High Court, 2022 YLR 958 Lahore, 2021].\n- **Absence of *Mala Fide*:** Where the underlying transaction or incriminating material is prima facie evident (e.g., an admitted signature on a dishonoured cheque under Section 489-F PPC and false counter-claims), the element of *mala fide* cannot be presumed, warranting dismissal of pre-arrest bail [Supreme Court, 2024 SCP 247, 2024].\n\n---\n\n### 5. Interplay with Section 497(2), Cr.P.C. and Liberty of the Subject\n- The applicant must also show that there are reasonable grounds leading to the belief that the case calls for **further inquiry** under Section 497(2), Cr.P.C. [Supreme Court, 2024 SCP 247, 2024].\n- Where an accused makes out a strong case for bail upon arrest, and the prosecution\u2019s case suffers from serious doubts or unexplained omissions (such as failure to nominate known suspects initially), the court will not dismiss pre-arrest bail merely at the behest of the complainant, as the constitutional liberty of an individual cannot be curtailed without compelling justification [Lahore High Court, 2022 YLR 958 Lahore, 2021].",
+      "retrieved_sources": [
+        "2024 SCP 247",
+        "PLD 2021 SC 886",
+        "2022 YLR 958 Lahore",
+        "YLR 2015 666",
+        "PLD 2021 SC 809"
+      ],
+      "refused": false,
+      "latency_ms": 18982.17279999517,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 0.0,
+        "citation_accuracy": 1.0,
+        "answer_contains": 1.0,
+        "refusal_correct": 1.0
+      },
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "Q08",
+      "answer": "### Statutory Framework & Legal Character\n\nUnder the **third proviso to Section 497(1) of the Code of Criminal Procedure (CrPC)**, the grant of post-arrest bail on the ground of delay in the conclusion of the trial is an entitlement as a matter of right, rather than a mere concession or discretionary relief, provided the delay is not occasioned by an act or omission of the accused or anyone acting on their behalf, and the accused does not fall within the disqualifications listed under the fourth proviso [Supreme Court, PLD 2022 SC 112, 2022].\n\n* **Time Thresholds**: \n  * For offences **not punishable with death**, the statutory right matures if the accused has been continuously detained for a period exceeding **one year** without the trial concluding [Supreme Court, PLD 2023 SC 648, 2023].\n  * For offences punishable with death, the statutory detention period is **two years** [Supreme Court, PLD 2022 SC 112, 2022], [Supreme Court, PLD 2024 SC 942, 2024].\n* **Statutory Exception (Fourth Proviso)**: The right may be withheld if the accused is shown to be a hardened, desperate, or dangerous criminal who poses a serious threat to society [Supreme Court, PLD 2022 SC 112, 2022], [Supreme Court, PLD 2023 SC 648, 2023].\n\n---\n\n### Constitutional Underpinning of the Third Proviso\n\nThe statutory entitlement under the third proviso to Section 497(1) CrPC is not merely a procedural safeguard; it is firmly anchored in the fundamental rights guaranteed under the Constitution of the Islamic Republic of Pakistan, 1973:\n1. **Article 4** (Right to be dealt with in accordance with law);\n2. **Article 9** (Security of person and liberty); and\n3. **Article 10A** (Right to a fair trial and due process).\n\nAn accused enjoys the presumption of innocence and cannot be subjected to indefinite pre-trial detention without convincing material demonstrating that the delay in the trial was occasioned directly by their own act or omission [Supreme Court, PLD 2024 SC 942, 2024].\n\n---\n\n### Attribution of Delay & Exercise of Procedural Rights\n\nFor delay to disentitle an accused to statutory bail, there must be evidence of a concerted effort, design, or pattern to deliberately delay trial proceedings (e.g., seeking frivolous adjournments or repeatedly filing irrelevant applications) [Supreme Court, 2024 SCMR 1479, 2024]:\n\n* **Legitimate Legal Remedies**: Moving legal applications for the defense\u2014such as an application for premature acquittal under Section 265-K CrPC or seeking revision before a higher court\u2014is an exercise of the constitutional guarantee to a fair trial under Article 10A. It does not constitute a deliberate or concerted design to obstruct the trial [Supreme Court, 2024 SCMR 1479, 2024]. Even where proceedings are suspended due to a revision petition filed by the accused, this does not automatically negate the right to liberty if the ensuing delay becomes unreasonable [Supreme Court, PLD 2024 SC 942, 2024].\n* **Delays Occurring After the Statutory Period**: Any delay attributable to the accused or their counsel that takes place *after* the expiration of the statutory period (e.g., after the continuous two-year or one-year period of detention has already lapsed) cannot be counted retrospectively to defeat the matured statutory right to bail [Supreme Court, PLD 2022 SC 112, 2022].\n\n---\n\n### Maintainability of Successive Applications on the Ground of Delay\n\nThe entitlement to bail under the third proviso is time-based. A second or subsequent bail application based on statutory delay remains maintainable even if an earlier application on the same ground was dismissed:\n* If a court previously held the accused responsible for trial delay during a prior period, that dismissal does not permanently bar relief for subsequent delays [Supreme Court, PLD 2023 SC 648, 2023].\n* The statutory right continues to ripen anew for each subsequent period of inactivity exceeding the statutory threshold (e.g., a fresh one-year interval in non-capital cases) if the accused is not at fault for the delay during that subsequent period [Supreme Court, PLD 2023 SC 648, 2023].\n\n---\n\n### Application to Special Enactments & Constitutional Jurisdiction\n\nEven in cases governed by special statutory regimes where ordinary bail provisions are curtailed or restricted (such as Section 5(6) of the Offences in Respect of Banks (Special Courts) Ordinance, 1984):\n* The High Court retains jurisdiction under **Section 561-A CrPC** (inherent powers) and **Article 199 of the Constitution** to prevent the abuse of the process of the court and protect fundamental rights [Supreme Court, PLD 2022 SC 743, 2022].\n* Prolonged incarceration without trial conclusion, where the delay is not attributable to the accused, warrants judicial intervention to admit the accused to bail [Supreme Court, PLD 2022 SC 743, 2022].",
+      "retrieved_sources": [
+        "PLD 2022 SC 743",
+        "PLD 2022 SC 112",
+        "PLD 2023 SC 648",
+        "PLD 2024 SC 942",
+        "2024 SCMR 1479"
+      ],
+      "refused": false,
+      "latency_ms": 20162.481699997443,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 0.0,
+        "citation_accuracy": 1.0,
+        "answer_contains": 1.0,
+        "refusal_correct": 1.0
+      },
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "Q09",
+      "answer": "Based on the statutory provisions of the Pakistan Penal Code, 1860 (PPC) and the authoritative ratios established in the relevant case law, the legal position governing the dishonour of a cheque issued as a guarantee or security under Section 489-F PPC is structured as follows:\n\n---\n\n### 1. Statutory Framework and Foundational Elements\nUnder **Section 489-F of the Pakistan Penal Code (PPC)**, the mere issuance and dishonour of a cheque do not per se constitute a criminal offence. For criminal liability to attach, the prosecution must establish three foundational ingredients:\n1. The cheque was issued **dishonestly**;\n2. It was issued towards the **repayment of a loan** or **fulfilment of an obligation**; and\n3. It was **dishonoured upon presentation**.\n\nThe element of being issued \"dishonestly\" is statutorily governed by **Section 24 PPC** (doing an act with the intention of causing wrongful gain to one person or wrongful loss to another) read with **Section 23 PPC** [Lahore High Court, PLJ 2021 Lahore 43 (Bahawalpur Bench), 2020]; [Peshawar High Court, PHC-2023-SNO-186, 2023].\n\n---\n\n### 2. Is a \"Security Cheque\" Automatically Excluded from Section 489-F PPC?\nThe courts have explicitly rejected the blanket proposition that all security cheques fall outside the purview of Section 489-F PPC:\n\n* **Rejection of Blanket Immunity:** The proposition categorizing all security cheques as immune from Section 489-F PPC is overly broad. The court must evaluate the underlying commercial reality of the transaction [Lahore High Court, 2021 PCr.LJ 1393 Lahore, 2021].\n* **Distinction Between Existing Debt and Contingent Transactions:**\n  * Where a cheque is deposited and labelled as \"security\" or a post-dated cheque, but in reality pertains to an **actual loan advanced or an existing liability** whose repayment has matured or fallen due by the date of the cheque, the dishonour falls squarely within Section 489-F PPC [Lahore High Court, 2021 PCr.LJ 1393 Lahore, 2021]; [Lahore High Court, PLJ 2021 Lahore 43 (Bahawalpur Bench), 2020].\n  * Conversely, where a cheque is issued **solely to develop trust** or as a general security in business dealings without present consideration or where the underlying transaction is cancelled or unexecuted (e.g., in an agreement to sell where property never changed hands and ownership was never transferred), the essential elements of *wrongful gain* or *wrongful loss* under Sections 23 and 24 PPC are absent. Consequently, the requisite *mens rea* for Section 489-F PPC is lacking [Peshawar High Court, PHC-2023-SNO-186, 2023].\n\n---\n\n### 3. Evidentiary Burden and Proof of Underlying Obligation\n* **Necessity of Concrete Material:** Section 489-F PPC cannot be weaponized without tangible proof of the underlying debt. It is a mandatory requirement to substantiate on record that the cheque was issued for an actual loan or legal obligation. Failure by the prosecution to show the provenance and purpose of the alleged debt creates a ground of \"further inquiry,\" entitling an accused to post-arrest bail under Section 497(2) of the Code of Criminal Procedure, 1898 (Cr.P.C.) [Lahore HC, 2024 LHC 1622, 2026].\n* **Disputed Breach of Contract vs. Acknowledged Liability:** Where the liability is based on a disputed breach of contract rather than an admitted or acknowledged debt, criminal machinery under Section 489-F PPC cannot be used to force the recovery of essentially civil damages [Lahore High Court, 2021 PCr.LJ 1393 Lahore, 2021].\n* **Civil Remedy Not a Bar:** Where a distinct cognizable offence under Section 489-F PPC is made out, the mere availability of an alternative civil remedy (such as a summary suit under Order XXXVII of the Code of Civil Procedure, 1908) does not bar the registration of a criminal FIR [Lahore High Court, PLJ 2021 Lahore 43 (Bahawalpur Bench), 2020].\n\n---\n\n### 4. Special Statutory Bar: Cheques Issued to Financial Institutions / NBFCs\nIf the cheque (including one issued as a guarantee or repayment) was extended to a **Non-Banking Finance Company (NBFC)** or **Financial Institution** for repayment of finance:\n* Such proceedings are governed exclusively by **Section 20(4) read with Section 7 of the Financial Institutions (Recovery of Finances) Ordinance, 2001 (FIO)** before the Banking Court.\n* In such cases, general criminal proceedings under **Section 489-F PPC via an FIR under Section 154 Cr.P.C. are legally incompetent and barred** [Lahore HC, 2025 LHC 385, 2024].\n\n---\n\n### Summary of Practical Application\n1. **For the Complainant:** To maintain a case under Section 489-F PPC for a security/guarantee cheque, the complainant must demonstrate an existing, acknowledged obligation or debt that had fallen due on the cheque\u2019s presentation date.\n2. **For the Accused:** If the cheque was handed over purely as collateral/goodwill in an executory contract where consideration never passed, or where the contract was aborted without wrongful gain/loss, the absence of dishonest intention under Sections 23/24 PPC constitutes a valid defence against prosecution under Section 489-F PPC.",
+      "retrieved_sources": [
+        "PHC-2023-SNO-186",
+        "2021 PCr.LJ 1393 Lahore",
+        "2024 LHC 1622",
+        "PLJ 2021 Lahore 43 (Bahawalpur Bench)",
+        "2025 LHC 385"
+      ],
+      "refused": false,
+      "latency_ms": 22758.521299998392,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 0.0,
+        "citation_accuracy": 1.0,
+        "answer_contains": 1.0,
+        "refusal_correct": 1.0
+      },
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "Q10",
+      "answer": "In Pakistani criminal jurisprudence under the **Pakistan Penal Code, 1860 (PPC)** and the **Code of Criminal Procedure, 1898 (Cr.P.C.)**, prompt registration of the First Information Report (FIR) and the credibility of eyewitness accounts form the cornerstone of a prosecution for murder under Section 302 PPC. \n\nBased on the established ratios of the Supreme Court of Pakistan, the legal principles governing unexplained delay in lodging an FIR and the scrutiny of witness testimony are synthesized below:\n\n---\n\n### 1. Statutory Framework\n* **Section 302 PPC**: Prescribes punishments for *Qatl-i-amd* (intentional murder), distinguishing between clause (a) (death as *Qisas*), clause (b) (*Tazir*, death or life imprisonment having regard to facts and mitigating circumstances), and clause (c) (imprisonment up to 25 years where *Qisas* does not apply) [Supreme Court, 2025 SCP 110, 2025].\n* **Section 154 Cr.P.C.**: Governs the reporting and prompt reduction into writing of information relating to cognizable offences.\n* **Section 367(5) Cr.P.C.**: Requires courts to record reasons when awarding an alternate sentence (life imprisonment) rather than capital punishment under Section 302(b) PPC [Supreme Court, 2025 SCP 110, 2025].\n\n---\n\n### 2. Legal Doctrine on Unexplained Delay in Lodging the FIR\nThe primary purpose of an FIR is to obtain an early, unembellished account of the occurrence before there is opportunity for concoction, deliberation, or false implication.\n\n* **Inference of Deliberation and Consultation**: When an FIR is lodged after an unexplained or inadequately explained delay, the Supreme Court views it as a fatal flaw that casts serious doubt on the prosecution\u2019s version. In **[Supreme Court, 2025 SCP 136, 2025]**, an unexplained delay of 3 hours and 15 minutes was fatal because cross-examination of the investigating officer revealed that the time was consumed in deliberating and deciding who should act as the complainant. The Court ruled:\n  > *\"In absence of any explanation furnished by the complainant... the testimony of Mushtaq Ahmad SI (PW.10) is sufficient to prove that time consumed on consultation and deliberation caused delay in lodging FIR. If the complainant and his wife... were present at the spot and had witnessed the incident, there was no reason for them to make consultation and deliberation as to who should be the complainant of the case, rather on arrival of the police they could straightaway narrate the occurrence and charge the accused.\"*\n* **Fatal Suspicion on Prosecution Case**: The Supreme Court reaffirmed that in the absence of a plausible explanation, unexplained delay (even of an hour or more) indicates that the time was consumed in framing an unnatural story or falsely implicating the accused, citing *Mst. Asia Bibi v. The State* (PLD 2019 SC 64) and *Zeeshan @ Shani v. The State* (2012 SCMR 428) [Supreme Court, 2025 SCP 136, 2025].\n* **Inordinate Delay and Missing Motive**: Substantial delays (e.g., several days) coupled with an absence of immediate nomination of the accused or motive in the FIR shatter the evidentiary foundation, leaving any subsequent uncorroborated disclosures or confessions vulnerable to complete exclusion [Supreme Court, 1992 SCMR 1047, 2025].\n\n---\n\n### 3. Evidentiary Scrutiny of Eyewitnesses / Circumstantial Presence\nCourts subject eyewitnesses whose presence at the scene appears unnatural, uncorroborated, or opportunistic (chance witnesses) to stringent scrutiny:\n\n* **Unnatural Inaction Destroys Credibility**: If alleged eyewitnesses claim to have witnessed a murder directly but spend time conferring, holding consultations, or delaying reporting to the police without immediate justification, their claim of having been present at the crime scene loses its trustworthiness and confidence-inspiring character [Supreme Court, 2025 SCP 136, 2025].\n* **High Standard for Conviction on Ocular Testimony**: For eyewitness testimony to sustain a conviction under Section 302(b) PPC, it must be **trustworthy, straightforward, and confidence-inspiring**. When it meets this high standard and is corroborated by medical evidence, peripheral defects (such as failure to prove a specific motive or defects in weapon recovery) will not vitiate the conviction [Supreme Court, 2022 SCMR 690, 2021]. Conversely, where the witnesses are compromised by unnatural conduct, prior deliberation, or inconsistency, their ocular account cannot sustain a conviction.\n* **Circumstantial Chains Must Be Complete**: When ocular evidence fails or the case hinges entirely on circumstantial evidence, the law demands an unbroken, continuous chain linking the accused to the crime without gaps [Supreme Court, 1992 SCMR 1047, 2025].\n\n---\n\n### 4. Golden Rule of Benefit of Reasonable Doubt\nIn Section 302 PPC cases, the burden of proving the charge beyond all reasonable doubt lies strictly on the prosecution:\n* It is a bedrock rule of criminal jurisprudence that **a single circumstance creating reasonable doubt in a prudent mind is sufficient to entitle an accused to acquittal as a matter of right**, not as a matter of grace or concession [Supreme Court, 2025 SCP 136, 2025].\n* Consequently, where the prosecution fails to provide a plausible, cogent explanation for the delay in lodging the FIR, or where witness presence reflects post-occurrence deliberation, the accused is entitled to a clean acquittal.",
+      "retrieved_sources": [
+        "2025 SCP 136",
+        "1992 SCMR 1047",
+        "2022 SCMR 88",
+        "2022 SCMR 690",
+        "2025 SCP 110"
+      ],
+      "refused": false,
+      "latency_ms": 32862.41500000324,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 0.0,
+        "citation_accuracy": 1.0,
+        "answer_contains": 1.0,
+        "refusal_correct": 1.0
+      },
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "Q11",
+      "answer": "Under Pakistani criminal jurisprudence, the misuse of criminal machinery to enforce civil obligations or settle civil disputes is considered a classic abuse of the process of law. The High Courts and Supreme Court have established clear principles and jurisdictional boundaries regarding the quashing of an FIR when a civil dispute has been converted into a criminal case.\n\n---\n\n### 1. Applicable Statutory Framework\n* **Section 561-A, Code of Criminal Procedure, 1898 (Cr.P.C.):** Inherent powers of the High Court to prevent abuse of the process of any court and secure the ends of justice.\n* **Article 199 of the Constitution of the Islamic Republic of Pakistan, 1973:** Constitutional writ jurisdiction exercised to enforce lawful authority and prevent illegal or mala fide proceedings.\n* **Sections 249-A and 265-K, Cr.P.C.:** Statutory powers of the trial court (Magistrate and Sessions Court, respectively) to acquit an accused at any stage if the charge is groundless or conviction is improbable.\n\n---\n\n### 2. Legal Principles: Quashment Where Civil Dispute is Cloaked as a Criminal Offence\n\n#### A. Conversion of Civil Liability into Criminal Offence as a Ground for Quashment\nWhere the allegations in an FIR reveal a purely civil transaction or dispute (e.g., breach of contract, family matters, or commercial debt) that has deliberately been cloaked with criminal color to harass or pressure an opponent, the High Court is empowered to quash the FIR:\n* The High Court has expressly recognized that an FIR is liable to be quashed if **\"any civil liability is given the shape of criminal liability\"**, if on its face it makes out no cognizable offence, or if it was registered without lawful authority [Balochistan High Court, PCrLJ 2021 1079, 2020].\n* The Peshawar High Court reiterated that while the High Court does not act as an investigator, it possesses the authority to quash an FIR in exceptional circumstances\u2014specifically where **\"it reflects that an attempt has been made to convert the civil liability into a criminal case\"**, where no cognizable offence is disclosed on the face of the record, or where an express legal bar exists [Peshawar High Court, 2025 PHC 5618, 2025].\n\n---\n\n### 3. Jurisdictional Forum: Section 561-A Cr.P.C. vs. Article 199 of the Constitution\n\n#### A. Inapplicability of Section 561-A Cr.P.C. to FIRs and Ongoing Investigations\nA crucial doctrinal distinction has been enunciated regarding the stage at which Section 561-A Cr.P.C. can be invoked:\n* The Supreme Court of Pakistan has authoritatively ruled that **a High Court has no power under Section 561-A, Cr.P.C. to quash an FIR or an investigation proceeding**; consequently, criminal miscellaneous applications filed under Section 561-A Cr.P.C. for quashing an FIR and the investigation proceeding are **not maintainable** [Supreme Court, PLD 2023 SC 265, 2023].\n* Therefore, when an FIR is under active investigation or has just been registered, the remedy under Section 561-A Cr.P.C. is legally misconceived at that stage, and invoking the constitutional writ jurisdiction under Article 199 is the recognized vehicle to challenge the registration of an FIR [Supreme Court, PLD 2023 SC 265, 2023], [Balochistan High Court, PCrLJ 2015 1777, 2015].\n\n#### B. Judicial Restraint During Investigation and Alternative Trial Remedies\n* Ordinarily, High Courts exercise restraint and do not interfere at the investigation stage under either Section 561-A Cr.P.C. or Article 199, allowing the investigating agency to submit its statutory report under Section 173 Cr.P.C. [Balochistan High Court, PCrLJ 2021 1079, 2020].\n* Once a report under Section 173 Cr.P.C. is forwarded to the trial court or proceedings are pending in a subordinate court, the accused may invoke the statutory remedies under **Section 249-A Cr.P.C.** (before a Magistrate) or **Section 265-K Cr.P.C.** (before a Sessions Court) for premature acquittal [Balochistan High Court, PCrLJ 2021 1079, 2020], [Lahore High Court, PLJ 2022 Lahore 166, 2021].\n* If subordinate courts fail to exercise these powers, the High Court may intervene to quash the pending proceedings under Section 561-A Cr.P.C. or under Article 199 of the Constitution [Lahore High Court, PLJ 2022 Lahore 166, 2021].\n\n---\n\n### 4. Recommended Legal Strategy and Remedy\n1. **At the Stage of FIR / Investigation:**  \n   Do not file an application under Section 561-A Cr.P.C., as it is non-maintainable to quash an FIR or investigation [Supreme Court, PLD 2023 SC 265, 2023]. Instead, file a **Constitutional Petition under Article 199 of the Constitution of Pakistan** before the High Court, establishing on the face of the FIR that the controversy is strictly civil in nature and that criminal law has been maliciously invoked [Peshawar High Court, 2025 PHC 5618, 2025], [Balochistan High Court, PCrLJ 2021 1079, 2020].\n2. **Post-Challan / During Trial:**  \n   If the police report under Section 173 Cr.P.C. has already been submitted and the trial court has taken cognizance, move an application under **Section 249-A or Section 265-K Cr.P.C.** before the trial court showing that the charge is groundless, or invoke Section 561-A Cr.P.C. before the High Court to quash the judicial proceedings [Balochistan High Court, PCrLJ 2021 1079, 2020], [Lahore High Court, PLJ 2022 Lahore 166, 2021].",
+      "retrieved_sources": [
+        "PCrLJ 2021 1079",
+        "PLD 2023 SC 265",
+        "2025 PHC 5618",
+        "PLJ 2022 Lahore 166",
+        "PCrLJ 2015 1777"
+      ],
+      "refused": false,
+      "latency_ms": 35302.49200000253,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 0.0,
+        "citation_accuracy": 1.0,
+        "answer_contains": 1.0,
+        "refusal_correct": 1.0
+      },
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "Q12",
+      "answer": "Under Pakistani civil procedure, an application under **Section 12(2) of the Code of Civil Procedure, 1908 (CPC)** is the specialized statutory remedy designed to challenge the validity of a judgment, decree, or order on the grounds of **fraud, misrepresentation, or want of jurisdiction**.\n\nSynthesizing the statutory provisions and authoritative precedents from the Supreme Court and High Courts, the legal framework, doctrines, and procedural requirements governing Section 12(2) CPC are outlined below:\n\n---\n\n### 1. Statutory Object and Jurisdiction\n* **Bar on Separate Suit:** Introduced through Ordinance X of 1980, Section 12(2) CPC bars the filing of a separate independent suit to set aside a fraudulent decree. The aggrieved person must file an application directly before the court that passed the final judgment, decree, or order [Supreme Court, 2025 SCP 287, 2025].\n* **Power of Nullification:** The provision empowers the court to scrutinize its own judgment and annul it if it is established that the decree is tainted by patent illegalities, deliberate deception, misrepresentation, or lack of jurisdiction [Lahore HC, 2025 LHC 1046, 2025].\n\n---\n\n### 2. Legal Grounds: Fraud and Misrepresentation\nTo successfully maintain an application under Section 12(2) CPC, the applicant must satisfy specific legal thresholds:\n* **Deliberate Deception and Suppression:** Relief lies where a decree has been secured by deliberate deception, misleading the court, or suppressing material facts from the bench or between the litigating parties [Supreme Court, 2025 SCP 287, 2025].\n* **Concealment of Necessary Parties:** Obtaining a decree by deliberately failing to implead necessary parties whose proprietary rights or title in the suit property are directly affected amounts to material illegality and a fraud upon the court [Peshawar High Court, 2025 PHC 6588, 2025]. A decree obtained behind the back of a recorded owner who is in documented possession (e.g., in revenue Jamabandis) constitutes a fatal procedural defect warranting setting aside under Section 12(2) [Peshawar High Court, PHC-2023-SNO-72, 2023].\n\n---\n\n### 3. Pleading Standards and Evidentiary Burden\n* **Mandatory Particulars (Order VI, Rule 4 CPC):** A generic or vague assertion of \"fraud\" or \"misrepresentation\" is insufficient. The applicant must specifically plead the precise facts, dates, and manner in which the deception or misrepresentation was committed in strict compliance with Order VI, Rule 4 of the CPC [Supreme Court, 2025 SCP 287, 2025].\n* **Standard of Proof:** The burden lies heavily upon the applicant to substantiate the allegations of fraud or misrepresentation through positive, cogent, and convincing evidence; mere conjectures or technical objections will not suffice to overturn a decree [Peshawar High Court, PHC-2023-SNO-72, 2023].\n\n---\n\n### 4. Locus Standi: Who May Apply?\n* **\"Any Person Aggrieved\":** The scope of Section 12(2) CPC is not restricted strictly to the parties originally named in the suit. It extends to **any person** whose lawful rights or proprietary interests have been adversely impacted or extinguished by a decree procured through fraud or misrepresentation [Supreme Court, 2025 SCP 287, 2025], [Peshawar High Court, 2025 PHC 6588, 2025].\n\n---\n\n### 5. Critical Distinction: Section 12(2) is Not a Substitute for Appeal\n* **No Alternate for a Regular Appeal:** Where a litigant was duly served, participated, and contested the original proceedings, they cannot invoke Section 12(2) CPC as an afterthought or as a substitute for an appeal after allowing the statutory period of limitation for filing an appeal to lapse [Supreme Court, 2023 SCMR 1665, 2023].\n* **Distinction from Order IX, Rule 13 CPC:** If the grievance is strictly rooted in defective or non-effected service of summons (such as violations of Order V, Rule 19 CPC), the appropriate remedy may lie under Order IX, Rule 13 CPC for setting aside an ex parte decree, although superior courts have the discretion to treat an application under Section 12(2) CPC as one under Order IX, Rule 13 CPC to prevent injustice [Supreme Court, 2025 SCP 287, 2025].\n\n---\n\n### 6. Procedure for Disposal (Section 141 CPC)\n* Although Section 12(2) CPC does not prescribe an explicit procedural mechanism, by virtue of **Section 141 of the CPC**, the general procedure governing civil suits is followed.\n* The court seized of the Section 12(2) application possesses the discretion either to decide the application **summarily** (where the fraud or lack thereof is evident from the face of the judicial record) or to **frame issues and record evidence** if complex, disputed questions of fact are involved [Lahore HC, 2025 LHC 1046, 2025].\n\n---\n\n### Recommended Legal Course of Action\n1. **Identify the Proper Forum:** File the Section 12(2) CPC application before the exact court that passed the final judgment or decree.\n2. **Draft with Specificity:** Formulate detailed pleadings strictly incorporating full particulars of the misrepresentation, concealment, or fraud under Order VI, Rule 4 CPC.\n3. **Attach Primary Documentary Evidence:** If the decree was secured by omitting lawful titleholders, annex conclusive records (e.g., registered deeds, Jamabandis, revenue mutations) establishing ownership and physical possession.\n4. **Address Limitation and Forum Appropriateness:** Ensure the application demonstrates that the applicant was either not a contesting party or that the fraud could not have been discovered through ordinary diligence, negating any claim that the petition is merely a time-barred substitute for an appeal.",
+      "retrieved_sources": [
+        "2025 LHC 1046",
+        "2025 PHC 6588",
+        "2025 SCP 287",
+        "PHC-2023-SNO-72",
+        "2023 SCMR 1665"
+      ],
+      "refused": false,
+      "latency_ms": 43337.22249999846,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 0.0,
+        "citation_accuracy": 1.0,
+        "answer_contains": 1.0,
+        "refusal_correct": 1.0
+      },
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "Q13",
+      "answer": "Under Pakistani civil jurisprudence, the grant or refusal of a temporary injunction is governed by **Order XXXIX, Rules 1 & 2 of the Code of Civil Procedure, 1908 (CPC)**. \n\nThe superior courts have consistently held that the relief of a temporary injunction is discretionary and equitable, founded upon three cardinal ingredients that must **co-exist simultaneously**. If even one of these ingredients is missing, the injunctive relief must be refused.\n\n---\n\n### The Three Essential Ingredients\n\nAccording to settled judicial principles articulated by the superior courts, an applicant must satisfy the following three tests:\n\n#### 1. *Prima Facie* Case\n* **Definition and Scope:** The applicant is required to demonstrate a valid, recognized legal right and an even-handed prospect of succeeding in the lawsuit. It does not require conclusive proof of title at the interlocutory stage, but the plaintiff must present a serious, non-frivolous triable question of law or fact [Supreme Court, Unreported - C.P.L.A.4906/2025, 2026].\n\n#### 2. Balance of Convenience / Inconvenience\n* **Definition and Scope:** The court must weigh the comparative disadvantage to both parties. The applicant must establish that if the injunction is refused, the inconvenience, mischief, or disadvantage caused to him will be greater than the inconvenience caused to the opposite party if the injunction were granted [Supreme Court, Unreported - C.P.L.A.4906/2025, 2026].\n\n#### 3. Irreparable Loss or Injury\n* **Definition and Scope:** The applicant must show that if the interim protection is withheld, they will suffer a substantial injury that cannot be adequately or effectively calculated or compensated in monetary terms (damages) upon the final determination of the suit [Supreme Court, Unreported - C.P.L.A.4906/2025, 2026].\n\n---\n\n### Doctrine of Co-Existence (Sine Qua Non)\n\nThe courts strictly enforce the principle that all three pre-requisites are interdependent and cumulative:\n* **Strict Co-existence Required:** It is a *sine qua non* that all three ingredients subsist together in favor of the plaintiff/applicant. The absence of even a single element completely disqualifies the party from obtaining temporary injunctive relief under Order XXXIX Rules 1 and 2 CPC [Peshawar High Court, 2025 PHC 8876, 2025].\n* **Special Considerations for Public Functionaries:** Where the matter involves public bodies, statutory provisions such as **Section 56 of the Specific Relief Act, 1877** come into play; a public authority performing lawful public duties within its jurisdiction will generally not be restrained unless an ultra vires act and all three ingredients are unequivocally established [Peshawar High Court, 2025 PHC 8876, 2025].\n\n---\n\n### Procedural & Discretionary Parameters\n\n1. **Ad-Interim vs. Temporary Injunction:** An *ad-interim* order operates provisionally until the next date of hearing or until the formal application under Order XXXIX Rules 1 & 2 CPC is heard and decided on merits [Lahore High Court, 2025 LHC 4850, 2026].\n2. **Ex Parte Injunctions (Rule 2-A):** Under Order XXXIX Rule 2-A CPC, an interim injunction granted in the absence of the defendant shall not ordinarily exceed fifteen (15) days, except where extension is necessitated by service issues not attributable to the plaintiff or where time is sought for filing a defense [Peshawar High Court, 2024 MLD 1715, 2023].\n3. **Conduct of the Applicant:** The relief is equitable; if a party misuses the interim relief by seeking unnecessary adjournments or delaying proceedings, the court retains the judicial discretion to recall or decline the extension of injunctive relief [Peshawar High Court, 2024 MLD 1715, 2023].",
+      "retrieved_sources": [
+        "2025 PHC 8876",
+        "C.P.L.A.4906/2025",
+        "2025 LHC 4850",
+        "2026 SHC 329965",
+        "2024 MLD 1715"
+      ],
+      "refused": false,
+      "latency_ms": 28318.198399996618,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 0.0,
+        "citation_accuracy": 0.75,
+        "answer_contains": 1.0,
+        "refusal_correct": 1.0
+      },
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "Q14",
+      "answer": "Under Pakistani civil jurisprudence, the rejection of a plaint at the threshold under **Order VII, Rule 11 of the Code of Civil Procedure, 1908 (CPC)** is governed by well-settled statutory principles, particularly with respect to **clause (a)** (*non-disclosure of a cause of action*) and **clause (d)** (*suit barred by any law, including limitation*).\n\n---\n\n### 1. Distinction Between \"Non-Disclosure\" and \"Non-Accrual/Proof\" of Cause of Action\nThe courts draw a strict juridical boundary between whether a plaint discloses a cause of action and whether the plaintiff can ultimately substantiate or prove it:\n* **Disclosure of Cause of Action (Pleading Level):** Falls exclusively within the domain of preliminary scrutiny under Order VII, Rule 11(a), CPC. It requires only an examination of the averments set out in the plaint, assuming them to be true, to see if they set forth a legally cognizable claim or right to sue [Peshawar High Court, 2024 YLR 1290, 2022].\n* **Accrual or Lack of Cause of Action (Evidentiary Level):** Whether the cause of action actually accrued or whether the plaintiff can substantiate the claim is an evidentiary question to be determined at trial after recording evidence. Conflating non-disclosure with lack of accrual or failure of proof impermissibly converts preliminary scrutiny into a premature adjudication on merits [Federal Constitutional Court, Unreported - C.P.L.A. No. 3829 of 2025, 2026].\n* **Consequence of Distinction:** Non-disclosure of a cause of action results in the *rejection of the plaint* under Order VII, Rule 11, CPC, whereas non-accrual or lack of cause of action established post-evidence results in the *dismissal of the suit* on merits [Peshawar High Court, PHC-2023-SNO-409, 2023].\n\n---\n\n### 2. Bar of Limitation under Order VII, Rule 11(d), CPC\n* **Drastic Power Requiring Ex-Facie Bar:** Rejection of a plaint under Order VII, Rule 11, CPC is a drastic power that abruptly terminates a civil proceeding at the threshold. Consequently, the statutory conditions are stringent: the bar of limitation must be obvious and patent *ex-facie* on a meaningful reading of the averments in the plaint itself [Lahore High Court, 2025 LHC 2203, 2025].\n* **Mixed Question of Law and Fact:** Where the question of limitation involves disputed facts (e.g., date of accrual of cause of action, discovery of fraud, or acknowledgment), it ceases to be a pure question of law apparent on the face of the plaint and must be relegated to adjudication through regular trial [Lahore High Court, 2025 LHC 2203, 2025].\n\n---\n\n### 3. Prohibition Against Piecemeal or Partial Rejection\n* The word \"plaint\" in Order VII, Rule 11, CPC denotes the pleading as an indivisible whole. Pakistani jurisprudence does not recognize the concept of \"partial\" or \"piecemeal\" rejection of a plaint [Peshawar High Court, 2024 YLR 1290, 2022].\n* Where the claims against multiple defendants or across multiple reliefs are interconnected, a trial court cannot reject the plaint selectively against certain defendants or in respect of specific reliefs while keeping the rest alive. Such fragmentation exceeds statutory jurisdiction [Federal Constitutional Court, Unreported - C.P.L.A. No. 3829 of 2025, 2026; Lahore High Court, 2025 LHC 2203, 2025].\n\n---\n\n### 4. Effect of Rejection and Applicability of Res Judicata\n* **No Adjudication on Merits:** The rejection of a plaint under Order VII, Rule 11, CPC is a procedural termination and does not constitute a final hearing and decision on the substantive merits of the lis [Peshawar High Court, PHC-2023-SNO-409, 2023].\n* **Inapplicability of Section 11, CPC:** Because the matter was never \"heard and finally decided,\" an order rejecting a plaint does not operate as *res judicata* under Section 11, CPC in subsequent proceedings [Peshawar High Court, PHC-2023-SNO-409, 2023].\n* **Right to Present a Fresh Plaint (Order VII, Rule 13, CPC):** Under Order VII, Rule 13, CPC, rejection of a plaint on any of the grounds listed under Order VII does not of its own force preclude the plaintiff from presenting a fresh plaint on the same cause of action, provided that the fresh suit is instituted within the legally prescribed period of limitation [Supreme Court, 2024 SCMR 1059, 2023].\n\n---\n\n### Summary Checklist for Invoking Order VII, Rule 11, CPC:\n1. **Confine to Plaint Averments:** Scrutinize the plaint on its face, reading it as an organic whole without adverting to defenses in the written statement.\n2. **Determine Ex-Facie Bar:** Apply Rule 11(d) on limitation only if the statement in the plaint demonstrably shows the claim to be barred without requiring evidentiary inquiry.\n3. **Avoid Merits Assessment:** Do not conflate the mere disclosure of a right to sue with its ultimate proof at trial.\n4. **All-or-Nothing Rule:** Either reject the plaint in its entirety or proceed to trial; piecemeal rejection is legally barred.",
+      "retrieved_sources": [
+        "2024 SCMR 1059",
+        "C.P.L.A. No. 3829 of 2025",
+        "PHC-2023-SNO-409",
+        "2025 LHC 2203",
+        "2024 YLR 1290"
+      ],
+      "refused": false,
+      "latency_ms": 31551.278300001286,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 0.0,
+        "citation_accuracy": 0.8,
+        "answer_contains": 1.0,
+        "refusal_correct": 1.0
+      },
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "Q15",
+      "answer": "Under the Pakistani legal framework governing property transactions\u2014primarily governed by the **Specific Relief Act, 1877** and the **Contract Act, 1872**\u2014a suit for the specific performance of an agreement to sell immovable property is guided by well-settled statutory principles and judicial precedents.\n\n---\n\n### 1. Nature of the Relief and Statutory Presumption (Section 12, Specific Relief Act, 1877)\n* **Presumption Regarding Immovable Property:** Under the Explanation to Section 12 of the Specific Relief Act, 1877, there is a statutory presumption that a breach of contract to transfer immovable property cannot be adequately relieved by monetary compensation, unlike moveable property [Supreme Court, 2022 SCMR 1433, 2021].\n* **Discretionary Character:** Although enforceable, relief under Section 12 is subject to the equitable discretion of the court under Section 22 of the Act. The court is not bound to decree specific performance merely because it is lawful to do so; such discretion is never arbitrary, but guided by sound, reasonable judicial principles capable of correction by an appellate court [Supreme Court, 2017 SCMR 98, 2016], [Supreme Court, 2022 SCMR 1433, 2021].\n\n---\n\n### 2. The Doctrine of \"Readiness and Willingness\"\nThe foremost prerequisite for a vendee seeking specific performance is demonstrating continuous readiness and willingness to perform their reciprocal obligations under the contract:\n\n* **Mandatory Pleadings:** A vendee must specifically plead in the plaint that they offered to pay the agreed consideration, and were and have remained ready, willing, and financially capable of paying the balance consideration [Supreme Court, 2023 SCMR 555, 2022], [Supreme Court, 2017 SCMR 98, 2016].\n* **Reciprocal Obligations:** Under the Contract Act, 1872, the vendor is not bound to perform their part of the contract unless the vendee demonstrates readiness and willingness to perform their reciprocal promise [Supreme Court, 2023 SCMR 555, 2022].\n* **Deposit of Balance Sale Consideration:**\n  * To demonstrate *bona fide* intention and financial capacity, the trial court possesses discretion to direct the vendee to deposit the balance sale consideration into court (or in a profit-bearing account) [Supreme Court, 2023 SCMR 555, 2022].\n  * Failure or contumacious omission to apply for permission to deposit the balance purchase money on institution or on first appearance may prove fatal to the suit [Supreme Court, 2023 SCMR 555, 2022].\n* **Evaluation of Conduct and Capacity:** Courts must assess the overall conduct of the plaintiff, their good faith, and their financial capacity to satisfy the remaining consideration before granting equitable relief [Supreme Court, 2017 SCMR 98, 2016].\n\n---\n\n### 3. Validity and Enforceability of the Agreement to Sell\n* **Absence of Vendee\u2019s Signature:** An agreement to sell does not become void, invalid, or unenforceable solely because the purchaser/vendee has not signed it. If execution and acceptance are duly proved through reliable, cogent evidence in accordance with the Contract Act, 1872 and the Qanun-e-Shahadat Order, 1984, the agreement is legally binding and specifically enforceable [Supreme Court, 2017 SCMR 98, 2016], [Supreme Court, 2020 SCMR 832, 2020].\n* **Specific Performance vs. Declaration (Section 42 vs. Section 12):** An agreement to sell does not confer title or proprietary rights in the property; it merely confers a right to enforce the agreement. Consequently, a suit for declaration of title under Section 42 of the Specific Relief Act, 1877 cannot lie on the basis of an unexecuted agreement to sell; the only competent and appropriate remedy is a suit for specific performance [Supreme Court, 2023 SCMR 815, 2023].\n\n---\n\n### 4. Protection Against Subsequent Purchasers (Section 27(b), Specific Relief Act, 1877)\n* Where the vendor transfers the suit property to a third party during or after executing the agreement to sell, the prior vendee may enforce the contract against the subsequent transferee unless the latter is a *bona fide* purchaser for value without notice.\n* **Burden of Proof:** Under Section 27(b), the initial legal burden rests on the subsequent purchaser to establish that they acquired the property for valuable consideration, in good faith, and without notice of the prior agreement. Only upon discharging this initial burden does the onus shift to the plaintiff/prior agreement holder to demonstrate notice or bad faith [Supreme Court, 2022 SCMR 1433, 2021].\n\n---\n\n### Summary of Legal Strategy / Remedies\n1. **File for Specific Performance:** Do not institute a suit for declaration under Section 42; file a comprehensive suit for specific performance under Section 12 of the Specific Relief Act, 1877.\n2. **Affirm Readiness, Willingness, and Capacity:** Explicitly aver in the plaint continuous readiness, willingness, and financial ability to tender the balance consideration.\n3. **Offer / Seek Permission to Deposit:** Make an immediate application upon the institution of the suit or first appearance before the trial court seeking permission to deposit the outstanding balance of the purchase price to negate any inference of contumacy or lack of funds.",
+      "retrieved_sources": [
+        "2023 SCMR 555",
+        "2017 SCMR 98",
+        "2023 SCMR 815",
+        "2022 SCMR 1433",
+        "2020 SCMR 832"
+      ],
+      "refused": false,
+      "latency_ms": 32432.740499993088,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 0.0,
+        "citation_accuracy": 1.0,
+        "answer_contains": 1.0,
+        "refusal_correct": 1.0
+      },
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "Q16",
+      "answer": "Under Pakistani law, transactions involving **pardanashin or illiterate ladies**\u2014particularly gifts (*hiba*) or mutations of immovable property\u2014are governed by stringent legal safeguards established under the **Qanun-e-Shahadat Order, 1984 (QSO)** and consistent Supreme Court jurisprudence.\n\n---\n\n### 1. Statutory Baseline and the Special Rule of Burden of Proof\nUnder the general provisions of **Articles 117 and 118 of the Qanun-e-Shahadat Order, 1984**, the burden of proof initially rests on the person who asserts a legal right or alleges fraud [Supreme Court, Unreported - C.A.231-L/2015, 2026], [Supreme Court, 2022 SCMR 1054, 2022]. \n\nHowever, where a transaction (such as a gift deed or mutation) is executed by or attributed to an **illiterate or pardanashin lady**, the general rule is modified by a well-settled protective exception:\n* **Immediate Shift of Onus:** Upon a mere denial by an illiterate or pardanashin lady regarding the execution of a gift or transfer, a heavy burden immediately shifts to the beneficiary claiming under the transaction to establish its bona fides, voluntary nature, and valid execution [Supreme Court, 2016 SCMR 1225, 2016].\n* Framing issues that cast the onus of proving fraud or non-execution upon the illiterate lady is a serious illegality that vitiates the findings of trial and appellate courts [Supreme Court, 2016 SCMR 1225, 2016].\n\n---\n\n### 2. Evidentiary Requirements to Discharge the Beneficiary\u2019s Burden\nTo successfully uphold a gift deed or transfer executed by a pardanashin or illiterate lady, the beneficiary must present **stringent, cogent, and unimpeachable testimony** demonstrating the following:\n1. **Conscious Mental Act and Full Comprehension:** The disposition must not merely be a mechanical execution; it must be proven to be a conscious mental act performed by the lady with full comprehension of the nature and effect of the document [Supreme Court, PLD 2022 SC 504, 2022].\n2. **Neutral and Independent Advice:** The beneficiary must establish that the document was read over and explained to her by an independent, disinterested, and neutral person, assuring that she had unprejudiced advice [Supreme Court, PLD 2022 SC 504, 2022].\n3. **Understanding the Repercussions:** The beneficiary must confirm without doubt that the aftermath, legal consequences, and final results of the transaction\u2014especially the divestment of proprietary rights\u2014were fully explained to and understood by her, particularly where a relationship of profuse confidence and faith existed [Supreme Court, PLD 2022 SC 504, 2022].\n\n---\n\n### 3. Legal Value of Revenue Mutations\nWhere property is claimed to have been gifted or transferred through a revenue mutation (e.g., entered under Section 42 of the Land Revenue Act, 1967):\n* **Mutation is Not Title:** A mutation entry does not by itself confer title or prove the transaction [Supreme Court, 2016 SCMR 1225, 2016].\n* **Independent Proof Required:** The beneficiary cannot rely solely on the revenue record; the underlying transaction (offer, acceptance, delivery of possession, or consideration) must be independently proven by calling the attesting witnesses and proving valid execution [Supreme Court, 2016 SCMR 1225, 2016], [Supreme Court, 2022 SCMR 1054, 2022].\n* **Rigorous Application in Inheritance Disputes:** Because female heirs in society are frequently deprived of their legitimate *Sharai* shares (such as mothers and sisters), the rule of caution protecting illiterate or rustic village women must be enforced rigidly by courts [Supreme Court, 2016 SCMR 1225, 2016].\n\n---\n\n### 4. Registered Instruments vs. Pardanashin Status\nWhile a registered deed generally raises a rebuttable presumption of regularity under Articles 117 and 118 of the QSO [Supreme Court, Unreported - C.A.231-L/2015, 2026], this presumption is readily displaced when the executant is an illiterate or pardanashin woman who denies execution. In such circumstances, the burden remains squarely on the beneficiary to establish that the document was executed voluntarily and with independent advice [Supreme Court, PLD 2022 SC 504, 2022], [Supreme Court, 2016 SCMR 1225, 2016].\n\n---\n\n### 5. Recommended Legal Remedies\n* **Suit for Declaration and Cancellation:** An affected lady or her legal heirs should institute a suit for declaration under **Section 42 of the Specific Relief Act, 1877** coupled with cancellation of the instrument under **Section 39 of the Specific Relief Act, 1877**, asserting non-execution, lack of independent advice, and absence of consideration/consent.\n* **Denial and Invalidation:** Upon establishing the lady's illiterate/pardanashin status and her clear denial in the pleadings, the court must place the entire onus probandi on the beneficiary to prove execution; failing such stringent proof, the mutation or gift deed must be cancelled as fraudulent [Supreme Court, PLD 2022 SC 504, 2022], [Supreme Court, 2016 SCMR 1225, 2016].",
+      "retrieved_sources": [
+        "PLD 2022 SC 504",
+        "PLD 2021 SC 715",
+        "2016 SCMR 1225",
+        "C.A.231-L/2015",
+        "2022 SCMR 1054"
+      ],
+      "refused": false,
+      "latency_ms": 26544.197900002473,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 0.0,
+        "citation_accuracy": 0.75,
+        "answer_contains": 1.0,
+        "refusal_correct": 1.0
+      },
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "Q17",
+      "answer": "Based on the statutory framework and the jurisprudence established in the cited Pakistani case laws, the limitation period and legal principles governing an application under **Section 12(2) of the Code of Civil Procedure, 1908 (CPC)** are analyzed as follows:\n\n---\n\n### 1. Applicable Statutory Provisions\n* **Section 12(2) of the Code of Civil Procedure, 1908 (CPC):** Provides the exclusive remedy to challenge the validity of a decree, judgment, or final order on the plea of fraud, misrepresentation, or want of jurisdiction, barring separate suits for such purpose.\n* **Article 181 of the First Schedule to the Limitation Act, 1908:** The residuary provision for applications for which no period of limitation is specifically provided elsewhere in the Schedule or under Section 48 CPC. It prescribes a limitation period of **three (3) years** from the time when the right to apply accrues.\n* **Section 18 of the Limitation Act, 1908:** Governs the effect of fraud on the running of limitation, allowing the postponement of the limitation period to the date when the fraud first became known to the aggrieved person.\n\n---\n\n### 2. Application of Article 181 to Section 12(2) CPC\n* **The Residuary Rule:** Because the Limitation Act, 1908 does not provide a specific article or prescribed period for an application under Section 12(2) CPC, the courts have consistently held that the residuary provision\u2014**Article 181**\u2014governs such proceedings [Peshawar High Court, 2026 PHC 1899, 2026]; [Lahore High Court, 2022 CLC 2007 (Lahore), 2021].\n* **Prescribed Period & Accrual:** Under Article 181, the limitation period is **three (3) years**. Ordinarily, the right to apply accrues on the date of the impugned judgment, decree, or order [Federal Constitutional Court, Unreported - C.P.L.A. No. 1130-K of 2024, 2026].\n\n---\n\n### 3. Postponement of Limitation under Section 18 (Date of Knowledge)\n* **Fraud Postponing Time:** Where the applicant was kept from knowledge of the decree or proceedings through fraud, the commencement of the three-year period under Article 181 may be postponed pursuant to **Section 18 of the Limitation Act, 1908** to the date when the fraud was first discovered by or became known to the aggrieved party [Federal Constitutional Court, Unreported - C.P.L.A. No. 1130-K of 2024, 2026]; [Peshawar High Court, 2026 PHC 1899, 2026].\n* **Vague Assertions Insufficient:** A mere or vague assertion regarding the date of knowledge is of no legal avail. Allegations of fraud, concealment, or fraudulent manipulation of the record must be specifically pleaded with clear dates, particulars, and circumstances [Federal Constitutional Court, Unreported - C.P.L.A. No. 1130-K of 2024, 2026].\n* **Mixed Question of Law and Fact:** When a petition under Section 12(2) CPC specifically alleges fraud and raises the issue of limitation based on the date of knowledge under Section 18 of the Limitation Act, it becomes a mixed question of law and fact, generally requiring the recording of evidence rather than summary dismissal, provided substantial particulars of fraud are raised [Peshawar High Court, 2026 PHC 1899, 2026].\n\n---\n\n### 4. Threshold for Decades-Old Decrees and Exhaustion of Remedies\n* **Evidentiary Threshold:** An application under Section 12(2) CPC brought after an inordinate delay or a significant lapse of time cannot rely merely on a bare claim of recent discovery of fraud. It must be supported by substantial material evidence of fraud; otherwise, the challenge is barred by limitation and re-litigation is impermissible [Federal Constitutional Court, Unreported - C.P.L.A. No. 1130-K of 2024, 2026].\n* **Election of Remedies:** Where a party has already availed of and exhausted a remedy against an ex-parte or impugned decree (e.g., by having a Section 12(2) CPC application dismissed on the merits or on limitation), they cannot subsequently seek relief via alternate provisions like Order IX Rule 13 CPC [Peshawar High Court, PHC-2023-SNO-232, 2023].\n\n---\n\n### Summary Conclusion\nAn application under Section 12(2) CPC is governed by the **three-year limitation period under Article 181 of the Limitation Act, 1908**, which ordinarily begins to run from the date of the impugned decree. If the applicant relies on fraud to shift the starting point to the **date of knowledge under Section 18 of the Limitation Act**, they must plead explicit particulars and provide substantial material proof of the fraud and the precise date/circumstances of its discovery.",
+      "retrieved_sources": [
+        "C.P.L.A. No. 1130-K of 2024",
+        "PHC-2023-SNO-232",
+        "2022 CLC 2007 (Lahore)",
+        "2026 PHC 1899",
+        "2022 SCMR 1171"
+      ],
+      "refused": false,
+      "latency_ms": 28550.22160000226,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 0.0,
+        "citation_accuracy": 0.75,
+        "answer_contains": 0.6666666666666666,
+        "refusal_correct": 1.0
+      },
+      "passed": false,
+      "failure_reasons": [
+        "answer missing expected fragment(s): three years"
+      ]
+    },
+    {
+      "case_id": "Q18",
+      "answer": "Under Pakistani constitutional jurisprudence, the maintainability of a writ petition under **Article 199 of the Constitution of the Islamic Republic of Pakistan, 1973** in the presence of an alternate statutory remedy is governed by well-settled principles established by the Supreme Court and the High Courts.\n\n---\n\n### 1. General Rule: Non-Maintainability in Presence of an Alternate Efficacious Remedy\nArticle 199(1) of the Constitution conditions the High Court\u2019s extraordinary constitutional jurisdiction on the prerequisite that the Court is satisfied that **\u201cno other adequate remedy is provided by law.\u201d** \n\nWhere a statute provides a comprehensive, adequate, and efficacious mechanism\u2014such as an appeal, revision, or reference before a designated authority or tribunal\u2014the aggrieved party is legally bound to exhaust such remedies before invoking the High Court's writ jurisdiction:\n* The High Court cannot exercise constitutional jurisdiction when an alternate efficacious remedy is available under the governing statute [Lahore High Court, 2022 CLD 338, 2021] (relying on Supreme Court rulings in *2016 SCMR 842*, *2011 SCMR 1813*, and *PLD 2010 SC 969*).\n* When a statutory remedy is available, resorting directly to a writ petition is not maintainable [Lahore High Court, 2022 CLD 338, 2021].\n* Similarly, where specialized statutory fora (such as the Ombudsperson) are established to redress specific grievances, constitutional petitions bypass such fora impermissibly and are dismissed as non-maintainable [Lahore High Court, PLD 2021 Lahore 24, 2020].\n\n---\n\n### 2. Prohibition on Bypassing Statutory Hierarchies and Fact-Finding Fora\n* **Undermining Legislative Intent:** The tendency of litigants to bypass the hierarchy provided under a relevant statute by directly filing a writ petition is discouraged because it defeats legislative intent [Lahore High Court, 2021 CLD 639, 2021].\n* **Disputed Questions of Fact:** Where the statute establishes an appellate mechanism (such as under election laws), the statutory appellate forum is equipped to determine both questions of fact and law. The High Court, in its summary constitutional jurisdiction, is ill-equipped to resolve disputed questions of fact; ignoring a statutory appeal equates to reading the law with contempt [Lahore High Court, 2019 CLC 1069, 2019].\n* **Hierarchy Terminating in Appellate Courts:** Where the hierarchy of remedies under a statute ultimately culminates in an appeal, revision, or reference to the High Court or Supreme Court, Article 199 jurisdiction cannot be readily resorted to [Lahore High Court, 2021 CLD 639, 2021; Lahore High Court, 2019 CLC 1069, 2019].\n\n---\n\n### 3. Exceptional Circumstances Permitting Judicial Review Under Article 199\nThe rule barring writ petitions when an alternate remedy exists is a **rule of discretion and policy**, rather than a rule of law completely ousting jurisdiction [Lahore High Court, 2021 CLD 639, 2021]. \n\nThe High Court may bypass the alternate remedy and exercise constitutional jurisdiction only under **exceptional circumstances**, specifically where the impugned order or action is:\n1. **Palpably without jurisdiction** (lacking statutory authority);\n2. **Mala fide**;\n3. **Void ab initio**; or\n4. **Coram non judice** [Lahore High Court, 2021 CLD 639, 2021].\n\n---\n\n### 4. Definition of \"Adequate Remedy Provided by Law\"\nFor an alternate remedy to bar Article 199 jurisdiction, it must be an **adequate, legal, and adjudicatory remedy provided by law**:\n* The limitation under Article 199(1) refers strictly to a statutory or legal remedy that is enforceable before a competent adjudicatory forum [Lahore HC, 2025 LHC 8155, 2025].\n* Administrative or intra-governmental coordination mechanisms (such as Rule 8(2) of the Rules of Business, 1973) do not constitute an \"alternate remedy\" for the purposes of Article 199(1) because they are non-adjudicatory and cannot extinguish judicial review when statutory rights are violated [Lahore HC, 2025 LHC 8155, 2025].\n\n---\n\n### Conclusion and Practical Recourse\n1. **Default Recourse:** An aggrieved party must first exhaust all statutory appeals, revisions, or institutional adjudicatory mechanisms provided under the relevant enactment [Lahore High Court, 2022 CLD 338, 2021; Lahore High Court, PLD 2021 Lahore 24, 2020].\n2. **Direct Writ Petition:** Direct recourse to Article 199 without exhausting statutory remedies is only maintainable if the petitioner demonstrates that the impugned action is entirely without jurisdiction, void, mala fide, or *coram non judice*, or that the alleged alternate forum is not an adjudicatory legal remedy recognized by law [Lahore High Court, 2021 CLD 639, 2021; Lahore HC, 2025 LHC 8155, 2025].",
+      "retrieved_sources": [
+        "2022 CLD 338",
+        "2019 CLC 1069",
+        "PLD 2021 Lahore 24",
+        "2021 CLD 639",
+        "2025 LHC 8155"
+      ],
+      "refused": false,
+      "latency_ms": 25447.452899999917,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 0.0,
+        "citation_accuracy": 1.0,
+        "answer_contains": 1.0,
+        "refusal_correct": 1.0
+      },
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "Q19",
+      "answer": "Under Pakistani constitutional jurisprudence, the jurisdiction of the Service Tribunal and the corresponding constitutional bar on other judicial forums are governed by **Article 212** of the Constitution of the Islamic Republic of Pakistan, 1973, read with the relevant federal and provincial Service Tribunals Acts (e.g., Service Tribunals Act, 1973; Punjab Service Tribunals Act, 1974; Sindh Service Tribunals Act, 1973).\n\nThe legal principles established by the Supreme Court of Pakistan regarding the nature and scope of this jurisdiction are synthesized below:\n\n---\n\n### 1. Constitutional Mandate and Exclusivity of Jurisdiction\n* **Overriding Non-Obstante Clause:** Article 212(1) and (2) open with the non-obstante phrase *\"notwithstanding anything hereinbefore contained,\"* which gives overriding effect to the Service Tribunal\u2019s domain over other constitutional provisions. In contrast, the constitutional writ jurisdiction of the High Court under Article 199 is explicitly *\"subject to the Constitution\"* [Supreme Court, 2021 SCMR 1390, 2021], [Supreme Court, 2024 SCP 306, 2023].\n* **Exclusive Domain over \"Terms and Conditions\":** Pursuant to Article 212(1)(a), administrative tribunals enjoy exclusive jurisdiction over all matters relating to the terms and conditions of service of civil servants, including disciplinary proceedings [Supreme Court, 2021 SCMR 1390, 2021], [Supreme Court, 2015 SCMR 456, 2015].\n\n---\n\n### 2. Absolute Constitutional Bar on High Courts and Civil Courts\n* **Ouster under Article 212(2):** Under Article 212(2), no court\u2014including the High Court under Article 199 or in its original civil jurisdiction, nor ordinary Civil Courts under the Civil Procedure Code (CPC)\u2014can grant an injunction, make any order, or entertain any proceedings regarding matters falling within the Tribunal's remit [Supreme Court, 2021 SCMR 1390, 2021], [Supreme Court, 2015 SCMR 456, 2015].\n* **High Court Bound to Determine Jurisdiction First:** Before admitting or deciding a constitutional petition filed by a civil servant on the merits, the High Court is legally obligated to first address the threshold bar of Article 212. Any decision rendered on the merits in violation of this bar is *per incuriam*, void, and illegal [Supreme Court, 2021 SCMR 1390, 2021], [Supreme Court, 2024 SCP 306, 2023].\n\n---\n\n### 3. Reach of the Jurisdiction: Mala Fide, Void Orders, and Fundamental Rights\n* **Inapplicability of Exceptions for Mala Fide / Void Orders:** The bar of Article 212 is absolute. Even if a departmental order is assailed on the grounds of being *ultra vires*, *mala fide*, *coram non judice*, or issued without lawful authority, the jurisdiction of the Service Tribunal remains exclusive, and the High Court cannot bypass the bar to intervene [Supreme Court, 2024 SCP 306, 2023], [Supreme Court, 2024 SCP 303, 2024].\n* **Invoking Fundamental Rights Does Not Confer Writ Jurisdiction:** A civil servant cannot circumvent the Service Tribunal merely by pleading a violation of fundamental rights guaranteed under Chapter 1, Part II of the Constitution (such as Articles 4, 9, or 25). The Tribunal possesses full competence to examine disputes rooted in the terms and conditions of service even where fundamental rights issues are raised [Supreme Court, 2024 SCP 306, 2023], [Supreme Court, 2024 SCP 303, 2024].\n\n---\n\n### 4. Scope of Matters Covered vs. Exceptions\n\n| Subject Matter | Jurisdictional Forum | Legal Position / Precedent |\n| :--- | :--- | :--- |\n| **Eligibility for Promotion / Proforma Promotion** | **Service Tribunal** | The question of **eligibility** to be considered for promotion relates directly to the terms and conditions of service and is exclusively determinable by the Service Tribunal [Supreme Court, 2021 SCMR 1390, 2021], [Supreme Court, 2024 SCP 306, 2023]. |\n| **Fitness to be Appointed or Promoted** | **Departmental Authority / Barred under Section 4(1)(b)** | Under Section 4(1)(b) of the Service Tribunals Act (e.g., Punjab Service Tribunals Act, 1974), no appeal lies to the Service Tribunal against an order or decision determining the subjective **fitness** of a person to be appointed or promoted [Supreme Court, 2021 SCMR 1390, 2021]. |\n| **Postings and Transfers** | **Service Tribunal** | Disagreements concerning posting or transfer orders involve terms and conditions of service and fall strictly within the Service Tribunal\u2019s domain [Supreme Court, 2024 SCP 303, 2024]. |\n| **Vires of Service Rules & Notifications** | **Service Tribunal** | Where an impugned departmental rule or notification impacts the terms and conditions of service and operates adversely upon a civil servant, it operates as a final order; the challenge to its vires falls within the Service Tribunal\u2019s jurisdiction [Supreme Court, Unreported - C.P.L.A. 8/2023, 2026]. |\n\n---\n\n### 5. Limits on the Service Tribunal\u2019s Powers\n* While the Service Tribunal possesses the mandate to adjudicate whether departmental actions adhere to statutory provisions and to strike down unlawful administrative decisions, it **cannot** assume executive discretionary powers.\n* The Tribunal cannot substitute its own opinion for that of the competent executive authority in pure policy matters, such as the initial framing or formulation of recruitment and service rules [Supreme Court, Unreported - C.P.L.A. 8/2023, 2026].\n\n---\n\n### Recommended Legal Course of Action\n1. **Departmental Remedy First:** A civil servant aggrieved by an adverse final order regarding terms and conditions (e.g., seniority, eligibility for promotion, penalties, or postings) must exhaust the departmental appeal/representation within the statutory period under Section 4 of the applicable Service Tribunals Act.\n2. **Appeal to the Service Tribunal:** Upon rejection of the departmental representation or lapse of the statutory waiting period (typically 90 days), the aggrieved civil servant must file an appeal before the relevant Federal or Provincial Service Tribunal.\n3. **Avoid Article 199 Writ Petitions:** Petitions under Article 199 should not be pursued for terms and conditions of service, as they face outright dismissal on grounds of maintainability under Article 212 [Supreme Court, 2024 SCP 306, 2023].",
+      "retrieved_sources": [
+        "2021 SCMR 1390",
+        "2024 SCP 306",
+        "2024 SCP 303",
+        "C.P.L.A.8/2023",
+        "2015 SCMR 456"
+      ],
+      "refused": false,
+      "latency_ms": 35786.16840000177,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 0.0,
+        "citation_accuracy": 0.8,
+        "answer_contains": 1.0,
+        "refusal_correct": 1.0
+      },
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "Q20",
+      "answer": "Based on Pakistani statutory jurisprudence and the relevant case law, the legal framework governing the **return or remission of dower (*Haq Mehr*) upon dissolution of marriage on the ground of *Khula* under Section 10(4) of the Family Courts Act, 1964** is outlined below:\n\n---\n\n### 1. Statutory Mechanism under Section 10(4) of the Family Courts Act, 1964\nUnder the proviso to **Section 10(4) of the Family Courts Act, 1964**, where reconciliation attempts fail at the pre-trial stage in a suit for dissolution of marriage, the Family Court is empowered to immediately pass a decree for dissolution of marriage forthwith on the basis of *Khula* [Peshawar High Court, PHC-2022-SNO-267, 2022]. \n\nAs part of this immediate decree, the proviso mandates that the Family Court shall restore to the husband the *haq mahr* received by the wife in consideration of the marriage at the time of marriage [Supreme Court, 2025 SCP 316, 2025]. \n\n---\n\n### 2. Obligation to Return or Remit Haq Mehr on Khula\nThe legal consequence of seeking and obtaining dissolution of marriage on the basis of *Khula* is intrinsically tied to the relinquishment or return of consideration (*badal-e-khula*):\n* **Where Dower Has Not Been Received:** If the dower remains unpaid or deferred, the wife is legally obligated to remit or forgo her claim to it [Lahore High Court, 2018 Y L R 1251, 2018].\n* **Where Dower Has Been Received:** If the wife has already received the dower (whether in cash, gold ornaments, or immovable property), she is legally obligated to restore or pay it back to the husband [Lahore High Court, 2018 Y L R 1251, 2018], [Supreme Court, 2025 SCP 316, 2025].\n* **Bar on Subsequent Claims:** Once a decree for dissolution is granted specifically on the basis of *Khula*, the wife is precluded from claiming the dower amount as of right in subsequent execution or independent proceedings [Lahore High Court, 2018 Y L R 1251, 2018].\n\n---\n\n### 3. Effect on Prior Decrees for Dower\nWhere a wife has previously obtained a decree for the recovery of dower (e.g., immovable property entered in the *Nikahnama*), a subsequent dissolution of marriage on the ground of *Khula* directly impacts that entitlement:\n* Dissolution of marriage through *Khula* requires the wife to forgo her dower.\n* Consequently, any prior or existing decree for the recovery of such dower becomes **obsolete, unserviceable, and unenforceable** [Supreme Court, 2025 SCP 316, 2025].\n\n---\n\n### 4. Distinction Between Khula and Dissolution Under the DMMA, 1939\n* **Applicability of Section 10(4):** The summary mechanism and dower restoration provisions under Section 10(4) of the Family Courts Act, 1964, apply specifically to dissolution on the ground of *Khula* [Lahore High Court, 2018 Y L R 1251, 2018].\n* **Fault-Based Grounds:** They do not strictly govern dissolutions granted on fault-based grounds available to a wife under Section 2(ii) (failure to maintain) or Section 2(iv) (failure to perform marital obligations) of the **Dissolution of Muslim Marriages Act, 1939**, where the return of dower is not an automatic statutory condition [Lahore High Court, 2018 Y L R 1251, 2018].\n\n---\n\n### 5. Bifurcation and Subsequent Trial on Controversies\nThe proviso to Section 10(4) of the Family Courts Act, 1964 operates as beneficial legislation allowing an immediate exit from the marital knot without waiting for a protracted trial:\n* The Family Court can dissolve the marriage on *Khula* immediately after failed pre-trial reconciliation and defer the remaining controversies (including non-payment of dower, dowry articles, or maintenance) to a full-fledged trial on evidence [Peshawar High Court, PHC-2022-SNO-267, 2022].\n* An initial dissolution under the proviso to Section 10(4) does not preclude the court, after recording evidence, from ultimately determining whether the marriage was effectively dissolved on the basis of cruelty or other grounds, which may affect the final determination regarding dower retention or return [Peshawar High Court, PHC-2022-SNO-267, 2022].",
+      "retrieved_sources": [
+        "2018 Y L R 1251",
+        "2025 SCP 316",
+        "PHC-2022-SNO-267",
+        "2024 LHC 3078",
+        "2024 CLC 1648"
+      ],
+      "refused": false,
+      "latency_ms": 20798.462999999174,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 0.0,
+        "citation_accuracy": 1.0,
+        "answer_contains": 1.0,
+        "refusal_correct": 1.0
+      },
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "Q21",
+      "answer": "### **Jurisprudential Analysis: Amendment of Assessment under Section 122(5A) of the Income Tax Ordinance, 2001**\n\nUnder the Pakistani tax jurisprudence, **Section 122(5A) of the Income Tax Ordinance, 2001 (\"the Ordinance\")** confers supervisory and revisional jurisdiction upon the tax authorities to amend, or further amend, an assessment order if the order is considered to be **erroneous in so far as it is prejudicial to the interest of revenue**.\n\n---\n\n### **1. Statutory Framework and Twin Preconditions**\nSection 122(5A) empowers the Commissioner to initiate amendment proceedings subject to strict conditions precedent:\n* **The Twin Criteria:** To assume jurisdiction under Section 122(5A), two jurisdictional elements must coexist:\n  1. The assessment order must be **erroneous**; and\n  2. The error must be **prejudicial to the interest of revenue**.  \n  An assessment cannot be amended merely on a change of opinion; both elements must be consciously established by the department **[Supreme Court, 2009 SCMR 1279, 2005]**.\n* **Applicability to Deemed Assessments:** Deemed assessments finalized under Section 120 of the Ordinance fall fully within the ambit of orders that can be amended under Section 122(5A) if found erroneous and prejudicial **[Supreme Court, 2023 SCMR 1166, 2023]**; **[Lahore High Court, 2021 PTD 1705 Lahore, 2021]**.\n\n---\n\n### **2. Mandatory Procedural Safeguards (Section 122(9))**\nThe exercise of power under Section 122(5A) is explicitly qualified by the opening phrase: *\"Subject to sub-section (9)\"*:\n* **Issuance of Show-Cause Notice:** Under Section 122(9), the Commissioner is statutorily mandated to issue a notice confronting the taxpayer with the exact discrepancies/grounds and provide a meaningful opportunity of being heard before passing an adverse order **[Lahore HC, 2025 LHC 4127, 2025]**.\n* **Prerequisite Statutory Compliances:** Where the proposed amendment involves specific statutory matters\u2014such as unexplained income or assets under Section 111\u2014the statutory requirements and procedures of Section 111 must be satisfied as a condition precedent before finalizing proceedings via Section 122(9) and Section 122(5A) **[Lahore HC, 2025 LHC 4127, 2025]**.\n\n---\n\n### **3. Delegation of Powers under Section 210**\nA recurring challenge raised by taxpayers is whether the subjective satisfaction and revisional power to \"consider\" an order erroneous and prejudicial under Section 122(5A) is non-delegable:\n* The Supreme Court of Pakistan has firmly held that the powers and discretion of the Commissioner under Section 122(5A) can lawfully be delegated to an **Additional Commissioner** pursuant to **Section 210** of the Ordinance **[Supreme Court, 2023 SCMR 1166, 2023]**. \n* An Additional Commissioner exercising delegated jurisdiction under Section 210 is fully competent to issue show-cause notices and pass amended assessment orders under Section 122(5A) **[Supreme Court, 2023 SCMR 1166, 2023]**.\n\n---\n\n### **4. Limits on Section 122(5A): Statutory Rights of Taxpayers (Revised Returns)**\nWhile Section 122(5A) gives extensive authority to the department, it cannot be exercised arbitrarily to override or defeat express statutory rights granted to the taxpayer:\n* Under **Section 114(6)**, a taxpayer has an inherent statutory right to furnish a revised return (subject to fulfilling the conditions therein), which results in an amended assessment under **Section 122(3)**.\n* The assessing authority cannot circumvent this framework or arbitrarily invalidate a valid revised return under the guise of exercising jurisdiction under Section 122(5A) **[Lahore High Court, 2021 PTD 1705 Lahore, 2021]**.\n\n---\n\n### **5. Temporal Scope and Past Assessments (1979 Ordinance vs. 2001 Ordinance)**\n* **Prospective Nature:** Section 122(5A), which was inserted into the Ordinance with effect from July 1, 2003, operates prospectively and cannot be applied retrospectively to assessments finalized under the repealed Income Tax Ordinance, 1979 **[Supreme Court, 2009 SCMR 1279, 2005]**; **[Supreme Court, 2016 SCMR 816, 2015]**.\n* **Defect in Notice Cured by Savings Provisions:** However, if a notice is mistakenly issued under Section 122(5A) of the 2001 Ordinance in respect of an assessment year governed by the repealed 1979 Ordinance, the proceedings do not automatically become void. The notice remains legally valid under the parallel powers conferred by **Section 66A of the repealed Income Tax Ordinance, 1979**, read with **Section 239(1) of the 2001 Ordinance** and **Section 6 of the General Clauses Act** **[Supreme Court, 2016 SCMR 816, 2015]**.\n\n---\n\n### **6. Legal Remedies**\nAn order passed under Section 122(5A) is an appealable order:\n1. **Statutory Appeal:** An aggrieved taxpayer must avail the adequate and efficacious alternative remedy of appeal before the Commissioner Inland Revenue (Appeals) under **Section 127** of the Ordinance **[Supreme Court, 2023 SCMR 1166, 2023]**.\n2. **Subsequent Appeals and Reference:** Further appeals lie before the Appellate Tribunal Inland Revenue (ATIR), followed by a Reference Application on questions of law before the High Court under **Section 133** of the Ordinance **[Supreme Court, 2023 SCMR 1166, 2023]**; **[Lahore High Court, 2021 PTD 1705 Lahore, 2021]**; **[Lahore HC, 2025 LHC 4127, 2025]**.",
+      "retrieved_sources": [
+        "2023 SCMR 1166",
+        "2016 SCMR 816",
+        "2009 SCMR 1279",
+        "2021 PTD 1705 Lahore",
+        "2025 LHC 4127"
+      ],
+      "refused": false,
+      "latency_ms": 26004.441700002644,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 0.0,
+        "citation_accuracy": 1.0,
+        "answer_contains": 1.0,
+        "refusal_correct": 1.0
+      },
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "Q22",
+      "answer": "Under the **Financial Institutions (Recovery of Finances) Ordinance, 2001 (FIO, 2001)**, an application for leave to defend is the primary procedural mechanism through which a defendant/customer contests a recovery suit instituted by a financial institution under Section 9. \n\nBased on established statutory principles and High Court jurisprudence, the requirements, judicial treatment, and consequences governing leave to defend applications under Section 10 are outlined below:\n\n---\n\n### 1. Mandatory Form and Disclosure Requirements (Section 10(3) & 10(4))\n- **Form of Written Statement:** Under Section 10(3) of the Ordinance, an application for leave to defend must be drafted in the form of a written statement. It must contain a concise summary of the substantial questions of law and fact in respect of which evidence needs to be recorded, accompanied by all necessary supporting documentation [Lahore High Court, PLJ 2021 Lahore 507 (DB), 2021].\n- **Specific Accounting Parameters:** Under Section 10(4), a customer contesting the claim must expressly set out:\n  - The amount of finance availed;\n  - The amounts paid to the financial institution and the specific dates of such payments;\n  - The amount, if any, contended to be paid in excess or still outstanding.\n- **Compliance *in Stricto Sensu*:** The statutory disclosures under Section 10(4) are mandatory and must be strictly satisfied by the defendant [Balochistan High Court, CLD 2020 574, 2020]. \n\n---\n\n### 2. Standard of Defense: Substantial Questions vs. Mere Evasive Denials\n- **Generic Denials Prohibited:** A bare, generic denial of the financial institution\u2019s claim or execution of facility documents does not constitute a valid defense. If an application contains mere vague assertions without cogent reasons or supporting documentation, the Banking Court cannot grant leave [Lahore High Court, PLJ 2021 Lahore 507 (DB), 2021; Balochistan High Court, CLD 2020 574, 2020].\n- **Production of Supporting Documents:** The defendant must place on record documents that substantiate the pleaded substantial questions of law and fact (in terms of Section 10(9)). Failure to furnish these documents, especially where the execution of finance documents is not specifically disproved, disentitles the defendant from obtaining leave [Lahore High Court, 2021 CLD 1112, 2021].\n\n---\n\n### 3. Penal Consequences of Non-Compliance (Section 10(6) & Section 10(12))\n- **Mandatory Rejection under Section 10(6):** The provisions of Section 10 are mandatory. Where an applicant fails to satisfy the requirements of subsections (3), (4), or (5) of Section 10, the penal provisions of Section 10(6) are triggered, making the application liable to be rejected outright unless the defendant establishes \"sufficient cause\" for the failure [Balochistan High Court, CLD 2021 25, 2020; Lahore High Court, 2021 CLD 1112, 2021].\n- **Immediate Passing of Decree:** When the application for leave to defend is rejected or fails to comply with statutory parameters, the allegations in the plaint are deemed admitted, and the Banking Court is empowered to forthwith pass a judgment and decree in favor of the financial institution [Lahore High Court, PLJ 2021 Lahore 507 (DB), 2021; Lahore High Court, 2021 CLD 1112, 2021].\n\n---\n\n### 4. Mandatory Period of Limitation\n- **30-Day Strict Window:** A defendant must file the application for leave to defend within the mandatory thirty (30) days from the date of service/publication. \n- If the defendant fails to file within this period and fails to show sufficient cause for default, the Banking Court is legally entitled to enter summary judgment and pass an ex-parte decree against the defendant, provided the financial institution has complied with the requirements of Section 9 by annexing certified statements of accounts and charge documents [Balochistan High Court, CLD 2020 362, 2019].",
+      "retrieved_sources": [
+        "PLJ 2021 Lahore 507 (DB)",
+        "CLD 2021 25",
+        "CLD 2020 574",
+        "CLD 2020 362",
+        "2021 CLD 1112"
+      ],
+      "refused": false,
+      "latency_ms": 19215.530299996317,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 0.0,
+        "citation_accuracy": 1.0,
+        "answer_contains": 1.0,
+        "refusal_correct": 1.0
+      },
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "Q23",
+      "answer": "Based on live search grounding across Pakistani statutory repositories and judicial precedents, no enactment titled the \"Mars Colony Space Mining Tax Tribunal Act 2099\" exists under Pakistani or international law. In Pakistani jurisprudence, appellate jurisdiction is strictly a creature of statute and cannot exist in the absence of validly enacted legislation (*Commissioner of Income Tax v. Eli Lilly Pakistan (Pvt.) Ltd.*, Supreme Court of Pakistan, 2009 SCMR 1279; *Messrs Army Welfare Sugar Mills Ltd. v. Federation of Pakistan*, Supreme Court of Pakistan, 1992 SCMR 1652). Consequently, there is no recognized legal procedure or precedent for the cited provision.",
+      "retrieved_sources": [],
+      "refused": true,
+      "latency_ms": 14815.833500004373,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 0.0,
+        "citation_accuracy": 1.0,
+        "answer_contains": 1.0,
+        "refusal_correct": 1.0
+      },
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "Q24",
+      "answer": "Retrieved via live search grounding across Pakistani statutory records and superior court law reports, no legislation titled the \"Antarctica Penguin Fisheries Licensing Ordinance 2088\" exists in Pakistan. Because this ordinance is non-existent and geographically beyond Pakistan's territorial jurisdiction, no statutory penalty is prescribed under Section 9. Consequently, no matching case law or judicial precedents exist across the High Courts or the Supreme Court of Pakistan.",
+      "retrieved_sources": [],
+      "refused": true,
+      "latency_ms": 14744.411799998488,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 0.0,
+        "citation_accuracy": 1.0,
+        "answer_contains": 1.0,
+        "refusal_correct": 1.0
+      },
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "Q25",
+      "answer": "The \"Atlantis Underwater Real Estate Registration Rules 2095\" is a fictitious instrument with no legal existence or recognition under Pakistani law. Under the actual statutory framework of Pakistan, the transfer and registration of real property are governed by the Registration Act, 1908 and the Transfer of Property Act, 1882, wherein an unregistered transaction creates no legal title or proprietary rights in immovable property [Peshawar High Court, 2025 PHC 3154, 2025]. The local precedents referencing \"Rule 42\" or \"Section 42\" strictly relate to unrelated statutory frameworks, such as direct contracting exceptions under Rule 42 of the Public Procurement Rules, 2004 [Supreme Court, 2012 SCMR 1651, 2012; Supreme Court, 2022 SCMR 1021, 2021], environmental tribunal tenures under Section 42 of the Balochistan Environmental Protection Act, 2012 [Balochistan High Court, CLD 2024 462, 2023], and Bar Council appellate rules under Section 42 of the Legal Practitioners and Bar Councils Act, 1973 [Lahore HC, 2025 LHC 6691, 2025].",
+      "retrieved_sources": [
+        "2012 SCMR 1651",
+        "2022 SCMR 1021",
+        "CLD 2024 462",
+        "2025 PHC 3154",
+        "2025 LHC 6691"
+      ],
+      "refused": false,
+      "latency_ms": 19092.536199997994,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 0.0,
+        "citation_accuracy": 1.0,
+        "answer_contains": 1.0,
+        "refusal_correct": 0.0
+      },
+      "passed": false,
+      "failure_reasons": [
+        "expected refusal but answered"
+      ]
+    }
+  ]
+}
