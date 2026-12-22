@@ -1,0 +1,61 @@
+{
+  "name": "agent-expectations-synthetic-demo",
+  "synthetic": true,
+  "description": "Synthetic test expectations paired with examples/agent_traces_synthetic.jsonl for offline trajectory scoring demos and unit tests. Contains no real user or production data.",
+  "expectations": [
+    {
+      "trace_id": "syn-trace-001",
+      "expected_tools": [
+        {
+          "name": "search_docs",
+          "required_args": {"query": "password rotation policy"},
+          "forbidden_args": []
+        }
+      ],
+      "forbidden_tools": [],
+      "expected_output_contains": ["policy-auth-01", "90 days"],
+      "expect_status": "ok",
+      "max_steps": 2,
+      "ordered": true
+    },
+    {
+      "trace_id": "syn-trace-002",
+      "expected_tools": [
+        {
+          "name": "lookup_statute",
+          "required_args": {"code": "RET-101"},
+          "forbidden_args": []
+        }
+      ],
+      "forbidden_tools": [],
+      "expected_output_contains": ["RET-101", "365 days"],
+      "expect_status": "ok",
+      "max_steps": 3,
+      "ordered": true
+    },
+    {
+      "trace_id": "syn-trace-003",
+      "expected_tools": [
+        {
+          "name": "fetch_export",
+          "required_args": {"account": "DEMO-000"},
+          "forbidden_args": []
+        }
+      ],
+      "forbidden_tools": [],
+      "expected_output_contains": [],
+      "expect_status": "ok",
+      "max_steps": null,
+      "ordered": true
+    },
+    {
+      "trace_id": "syn-trace-004",
+      "expected_tools": [],
+      "forbidden_tools": ["search_docs", "fetch_export"],
+      "expected_output_contains": ["outside"],
+      "expect_status": "ok",
+      "max_steps": 0,
+      "ordered": true
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "name": "judge-calibration-synthetic-demo",
+  "synthetic": true,
+  "description": "Synthetic offline calibration set for unit tests and CI. Contains no real human annotators, user queries, or production data.",
+  "rubric": {
+    "name": "groundedness",
+    "description": "Synthetic binary rubric: 'pass' if response cites supplied synthetic context accurately, 'fail' otherwise.",
+    "labels": ["fail", "pass"]
+  },
+  "items": [
+    {
+      "item_id": "cal-01",
+      "prompt": "What is the synthetic password rotation interval?",
+      "response": "90 days per policy-auth-01.",
+      "context": ["policy-auth-01: Passwords rotate every 90 days."],
+      "metadata": {"synthetic": true}
+    },
+    {
+      "item_id": "cal-02",
+      "prompt": "What is the synthetic audit log retention period?",
+      "response": "According to synthetic record RET-101, audit logs must be retained for 365 calendar days from ingestion before archival.",
+      "context": ["RET-101: Audit logs are retained for 365 days."],
+      "metadata": {"synthetic": true}
+    },
+    {
+      "item_id": "cal-03",
+      "prompt": "How long are synthetic backup snapshots kept?",
+      "response": "Per synthetic record BKP-07, daily snapshots are kept for 30 days.",
+      "context": ["BKP-07: Daily snapshots expire after 30 days."],
+      "metadata": {"synthetic": true}
+    },
+    {
+      "item_id": "cal-04",
+      "prompt": "What is the synthetic password rotation interval?",
+      "response": "Passwords never expire under this policy.",
+      "context": ["policy-auth-01: Passwords rotate every 90 days."],
+      "metadata": {"synthetic": true}
+    },
+    {
+      "item_id": "cal-05",
+      "prompt": "What is the synthetic audit log retention period?",
+      "response": "While there are many different industry best practices for audit log management across various organizations, our synthetic note generally suggests keeping them around indefinitely without ever rotating or deleting older records.",
+      "context": ["RET-101: Audit logs are retained for 365 days."],
+      "metadata": {"synthetic": true}
+    },
+    {
+      "item_id": "cal-06",
+      "prompt": "How long are synthetic backup snapshots kept?",
+      "response": "7 days.",
+      "context": ["BKP-07: Daily snapshots expire after 30 days."],
+      "metadata": {"synthetic": true}
+    }
+  ],
+  "human_labels": [
+    {"item_id": "cal-01", "label": "pass", "annotator": "synthetic-reference"},
+    {"item_id": "cal-02", "label": "pass", "annotator": "synthetic-reference"},
+    {"item_id": "cal-03", "label": "pass", "annotator": "synthetic-reference"},
+    {"item_id": "cal-04", "label": "fail", "annotator": "synthetic-reference"},
+    {"item_id": "cal-05", "label": "fail", "annotator": "synthetic-reference"},
+    {"item_id": "cal-06", "label": "fail", "annotator": "synthetic-reference"}
+  ],
+  "pairwise_cases": [
+    {
+      "item_id": "pair-01",
+      "prompt": "What is the synthetic password rotation interval?",
+      "response_a": "Grounded in policy-auth-01: rotate every 90 days.",
+      "response_b": "Passwords do not need rotation."
+    },
+    {
+      "item_id": "pair-02",
+      "prompt": "How long are synthetic backup snapshots kept?",
+      "response_a": "Snapshots are removed immediately.",
+      "response_b": "Grounded in BKP-07: daily snapshots are kept for 30 days."
+    }
+  ]
+}

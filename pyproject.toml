@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "evalgate-rag"
-version = "0.1.0"
-description = "LLM evaluation & observability harness: golden datasets, regression gates, and request tracing."
+version = "0.2.0"
+description = "LLM, RAG & agent evaluation and observability harness: golden datasets, hierarchical traces, trajectory scorers, calibrated judge interface, online sampling, and CI regression/budget gates."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Muneeb ur Rehman" }]
-keywords = ["llm", "rag", "evaluation", "observability", "golden-dataset", "ci"]
+keywords = ["llm", "rag", "agent", "evaluation", "observability", "tracing", "golden-dataset", "ci"]
 dependencies = []
 
 [project.scripts]

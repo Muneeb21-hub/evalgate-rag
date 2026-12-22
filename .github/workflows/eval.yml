@@ -30,6 +30,27 @@ jobs:
       - name: Regression gate (run vs baseline)
         run: python -m evalgate gate --report run.json --baseline demo_baseline.json
 
+      - name: Run synthetic agent-trace evaluation and save baseline
+        run: >
+          python -m evalgate eval-traces
+          --traces examples/agent_traces_synthetic.jsonl
+          --expectations examples/agent_expectations_synthetic.json
+          --json-out agent_run.json
+          --out agent_report.html
+          --md-out agent_report.md
+          --baseline agent_demo_baseline.json
+          --save-baseline
+          --max-p95-latency-ms 1000
+          --max-total-cost-usd 0.01
+
+      - name: Agent regression & budget gate
+        run: >
+          python -m evalgate gate
+          --report agent_run.json
+          --baseline agent_demo_baseline.json
+          --max-p95-latency-ms 1000
+          --max-total-cost-usd 0.01
+
       - name: Upload evaluation report
         uses: actions/upload-artifact@v4
         with:
@@ -37,3 +58,6 @@ jobs:
           path: |
             report.html
             run.json
+            agent_run.json
+            agent_report.html
+            agent_report.md

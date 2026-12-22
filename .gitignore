@@ -16,4 +16,8 @@ report.json
 run.json
 run_*.json
 demo_baseline.json
+agent_run.json
+agent_demo_baseline.json
+agent_report.html
+agent_report.md
 .DS_Store

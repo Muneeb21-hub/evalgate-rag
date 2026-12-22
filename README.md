@@ -2,13 +2,16 @@
 
 [![EvalGate CI](https://github.com/Muneeb21-hub/evalgate-rag/actions/workflows/eval.yml/badge.svg)](https://github.com/Muneeb21-hub/evalgate-rag/actions/workflows/eval.yml)
 
-**LLM & RAG evaluation and observability harness** — golden datasets, retrieval and
-citation-grounding metrics, a CI regression gate, and SQLite request tracing.
+**LLM, RAG & agent evaluation and observability harness** — golden datasets, retrieval and
+citation-grounding metrics, hierarchical agent traces (`Trace` / `Span` / `ToolCall`),
+trajectory & tool-call scorers, calibrated LLM-as-judge interface, online-eval sampling,
+CI regression & cost/latency budget gates, SQLite tracing, and HTML/Markdown reports.
 Pure Python 3.10+ standard library only (`0` third-party runtime dependencies).
 
 EvalGate was built to evaluate and regression-gate **AI Lawyers Diary's** production
-legal RAG pipeline (**Enterprise RAG 2.0**), while staying lightweight enough to run
-offline in CI using a deterministic demo adapter.
+legal RAG pipeline (**Enterprise RAG 2.0**) and extended in **v0.2.0** for agent
+evaluation and observability, while staying lightweight enough to run offline in CI
+using deterministic demo/fake components.
 
 - **Golden datasets** — versioned JSON/JSONL test cases with questions, optional
   retrieval filters, `expected_sources`, `expected_answer_contains` fragments, and
@@ -17,11 +20,23 @@ offline in CI using a deterministic demo adapter.
   citations), citation accuracy (verifying inline citations against retrieved
   sources), answer-fragment coverage, refusal accuracy, latency P50/P95, and cost
   accounting.
-- **CI regression gate** — compares every run against a committed baseline JSON and
-  exits non-zero when retrieval quality, refusal accuracy, latency, or cost regresses
-  beyond tolerance.
-- **SQLite tracing & HTML reports** — logs every evaluated query to a local SQLite
-  database and renders a self-contained HTML report with per-case failure notes.
+- **Agent trace model & JSONL ingestion** — validated `Trace` → `Span` → `ToolCall`
+  hierarchy with cycle/orphan checks, derived token/cost/latency totals, streaming
+  line-numbered JSONL ingestion, and SQLite persistence (`agent_traces`).
+- **Trajectory & tool-call scorers** — tool selection P/R/F1, sequence match
+  (`lcs`, `in_order`, `exact`), argument accuracy, tool call success rate, error
+  recovery rate, redundant call rate, step efficiency, and forbidden tool checks.
+- **Judge interface & calibration** — `Judge` ABC with deterministic `FakeJudge` and
+  `CallableJudge` (no live API calls in tests/CI), Cohen's κ, linear/quadratic
+  weighted κ, confusion matrices, A/B swap position-bias checks, and verbosity-bias
+  correlation checks.
+- **Online-eval sampling & CI budget gates** — priority-retaining `OnlineSampler`
+  (`error` > `high_latency` > `high_cost` > `random`) with seeded reservoir capping
+  and stream-order-invariant SHA-256 hash mode, plus relative regression and absolute
+  cost/latency budget gating.
+- **SQLite tracing & HTML/Markdown reports** — logs RAG and agent traces to a local
+  SQLite database and renders self-contained HTML reports (inline CSS) and
+  GitHub-Flavored Markdown reports.
 
 ---
 
@@ -91,13 +106,14 @@ EVALGATE_ALD_PROJECT_DIR=/path/to/ai_lawyers_diary \
 
 Executed offline with the built-in `DemoRAGAdapter` over the 12 synthetic sample
 cases ([examples/legal_golden.json](examples/legal_golden.json) — not real legal
-authority). This is what runs in GitHub Actions CI with zero secrets.
+authority). This runs in GitHub Actions CI with zero secrets.
 
 ```bash
 python -m evalgate run \
   --dataset examples/legal_golden.json \
   --adapter demo \
   --out report.html \
+  --md-out report.md \
   --json-out run.json \
   --baseline demo_baseline.json
 ```
@@ -114,33 +130,120 @@ python -m evalgate run \
 
 ---
 
+## Agent Evaluation & Observability (v2)
+
+EvalGate v0.2.0 adds offline-first agent evaluation built on the same zero-dependency
+Python core.
+
+### Synthetic Agent-Trace Demo (`synthetic`)
+
+Executed offline over 4 **synthetic** traces
+([examples/agent_traces_synthetic.jsonl](examples/agent_traces_synthetic.jsonl),
+paired with [examples/agent_expectations_synthetic.json](examples/agent_expectations_synthetic.json)
+— illustrative demo data only, not production traffic or real users). This runs in
+GitHub Actions CI with zero secrets.
+
+```bash
+python -m evalgate eval-traces \
+  --traces examples/agent_traces_synthetic.jsonl \
+  --expectations examples/agent_expectations_synthetic.json \
+  --json-out agent_run.json \
+  --out agent_report.html \
+  --md-out agent_report.md \
+  --baseline agent_demo_baseline.json \
+  --save-baseline \
+  --max-p95-latency-ms 1000 \
+  --max-total-cost-usd 0.01
+```
+
+| Metric | Value (`synthetic`, `n=4`) | Notes |
+|---|---|---|
+| **Pass rate** | **75.0%** (3/4) | `syn-trace-001`, `syn-trace-002`, `syn-trace-004` pass; `syn-trace-003` fails (status `error`) |
+| **Task completed** | **75.0%** | Fraction of traces with `status == "ok"` |
+| **Tool precision** | **0.875** | `syn-trace-002` retries `lookup_statute` once (`[1.0, 0.5, 1.0, 1.0]`) |
+| **Tool recall** | **1.000** | All expected tools invoked across the 4 synthetic traces |
+| **Tool recovery rate** | **0.750** | `syn-trace-002` recovers after timeout; `syn-trace-003` does not recover |
+| **Redundant call rate** | **0.000** | Retrying a failed call is not counted as redundant |
+| **Latency P50 / P95** | **210.0 ms / 780.0 ms** | Sorted synthetic latencies: `[95.0, 210.0, 420.0, 780.0]` ms |
+| **Total cost** | **$0.000800** | Recorded synthetic span costs (`$0.0005 + $0.0002 + $0.0 + $0.0001`) |
+
+### LLM-as-Judge Interface & Calibration
+
+[evalgate/judge.py](evalgate/judge.py) provides:
+
+- `Judge` ABC with `evaluate()`, default pointwise `compare()`, and rubric-validated `evaluate_batch()`.
+- Deterministic `FakeJudge` and pluggable `CallableJudge` (no live API or HTTP judge calls are bundled or executed in tests/CI).
+- Calibration vs human labels: `agreement_rate()`, `confusion_matrix()`, `cohens_kappa()`, `weighted_cohens_kappa()` (`"linear"` / `"quadratic"`), `interpret_kappa()` (Landis & Koch bands), and `calibrate_judge()`.
+- Bias checks: `check_position_bias()` (A/B order-swap flip rate & consistency) and `check_verbosity_bias()` (Pearson correlation between response length and score).
+- Synthetic calibration fixture: [examples/judge_calibration_synthetic.json](examples/judge_calibration_synthetic.json) (`"synthetic": true`, no real human annotators).
+
+### Online-Eval Sampling
+
+[evalgate/sampling.py](evalgate/sampling.py) provides `OnlineSampler` and `SamplingPolicy`:
+
+- Single-pass streaming sampling with priority retention: `error` > `high_latency` > `high_cost` > `random`.
+- Seeded RNG reproducibility and stream-order-invariant SHA-256 `deterministic_hash=True` mode.
+- Algorithm R reservoir capping (`max_samples`) preserving priority traces ahead of normal random samples.
+- `run_online_eval()` runs sampling → trajectory evaluation → optional judge evaluation into an `AgentEvalReport`.
+
+---
+
 ## Quickstart
 
-### 1. Offline Demo & Regression Gate (No API Keys Required)
+### 1. Offline RAG Demo & Regression Gate (No API Keys Required)
 
 ```bash
 git clone https://github.com/Muneeb21-hub/evalgate-rag.git
 cd evalgate-rag
 
-# Run the synthetic demo dataset and save a demo baseline
+# Run the synthetic demo dataset and save a demo baseline + HTML/Markdown reports
 python -m evalgate run \
   --dataset examples/legal_golden.json \
   --adapter demo \
   --out report.html \
+  --md-out report.md \
   --json-out run.json \
   --baseline demo_baseline.json
 
-# Gate a run against the saved baseline (0 = pass, 1 = regression, 2 = error)
+# Gate a run against the saved baseline (0 = pass, 1 = regression/budget fail, 2 = error)
 python -m evalgate gate --report run.json --baseline demo_baseline.json
 
 # Inspect recent SQLite traces
 python -m evalgate traces --limit 20
 ```
 
-Optionally install the console script (`pip install -e .`) to invoke `evalgate`
-directly.
+### 2. Offline Synthetic Agent-Trace Evaluation & Budget Gate
 
-### 2. Running Against AI Lawyers Diary (Real Pipeline)
+```bash
+# Evaluate synthetic agent traces with budgets and HTML/Markdown reports
+python -m evalgate eval-traces \
+  --traces examples/agent_traces_synthetic.jsonl \
+  --expectations examples/agent_expectations_synthetic.json \
+  --json-out agent_run.json \
+  --out agent_report.html \
+  --md-out agent_report.md \
+  --baseline agent_demo_baseline.json \
+  --save-baseline \
+  --max-p95-latency-ms 1000 \
+  --max-total-cost-usd 0.01
+
+# Gate against baseline and budgets
+python -m evalgate gate \
+  --report agent_run.json \
+  --baseline agent_demo_baseline.json \
+  --max-p95-latency-ms 1000 \
+  --max-total-cost-usd 0.01
+
+# Budget-only gate (no baseline required)
+python -m evalgate gate \
+  --report agent_run.json \
+  --max-p95-latency-ms 1000 \
+  --max-total-cost-usd 0.01
+```
+
+Optionally install the console script (`pip install -e .`) to invoke `evalgate` directly.
+
+### 3. Running Against AI Lawyers Diary (Real RAG Pipeline)
 
 Copy `.env.example` and configure **either** your deployed Firebase Callable
 endpoint **or** your local `ai_lawyers_diary` checkout path (never commit `.env`):
@@ -180,21 +283,28 @@ python -m evalgate run \
 
 ```text
 evalgate/
-  schemas.py    EvalCase (with optional filters), AdapterResponse, CaseResult, RunReport
-  dataset.py    JSON + JSONL golden-dataset loader and validator
-  metrics.py    Pure functions: Recall@K, MRR, citation & refusal accuracy, percentiles, cost
-  adapters.py   Adapter base + DemoRAGAdapter, HTTPAdapter, AILawyersDiaryAdapter, stubs
-  runner.py     Executes cases, extracts [id] & [Court, Citation, Year] citations, scores runs
-  tracing.py    SQLite trace store + example price table
-  gate.py       Baseline save/load, regression comparison, CI verdict
-  report.py     Self-contained HTML report (inline CSS)
-  cli.py        CLI: run / gate / traces
+  schemas.py      EvalCase (with optional filters), AdapterResponse, CaseResult, RunReport
+  dataset.py      JSON + JSONL golden-dataset loader and validator
+  metrics.py      Pure functions: Recall@K, MRR, citation & refusal accuracy, percentiles, cost
+  adapters.py     Adapter base + DemoRAGAdapter, HTTPAdapter, AILawyersDiaryAdapter, stubs
+  runner.py       Executes cases, extracts [id] & [Court, Citation, Year] citations, scores runs
+  trace_model.py  Hierarchical Trace / Span / ToolCall dataclasses + validated JSONL I/O
+  trajectory.py   Pure trajectory & tool-call scorers + TrajectoryExpectation / evaluation
+  judge.py        Judge ABC, FakeJudge, CallableJudge, Cohen's kappa, position & verbosity bias
+  sampling.py     OnlineSampler (priority + reservoir + hash) + AgentEvalReport + run_online_eval
+  tracing.py      SQLite TraceStore (v1 traces + v2 agent_traces + ingest_jsonl) + price table
+  gate.py         Baseline comparison, agent regression tolerances, absolute cost/latency budgets
+  report.py       Self-contained HTML (RAG + agent span timeline) & GitHub-Flavored Markdown reports
+  cli.py          CLI: run / eval-traces / gate / traces
 examples/
-  legal_golden.json        12 synthetic demo cases (incl. 3 refusal cases)
-  legal_golden_real.json   25 sanitised Pakistani case-law benchmark cases (incl. 3 refusal cases)
-baseline.json              Committed production-pipeline baseline (2026-12-15, n=25)
-tests/                     48 unit tests (metrics, dataset, gate, runner, mocked ALD adapter)
-.github/workflows/eval.yml CI: 48 unit tests + offline demo eval + regression gate
+  legal_golden.json                  12 synthetic RAG demo cases (incl. 3 refusal cases)
+  legal_golden_real.json             25 sanitised Pakistani case-law benchmark cases (incl. 3 refusal cases)
+  agent_traces_synthetic.jsonl       4 synthetic agent traces (labeled synthetic: true)
+  agent_expectations_synthetic.json  4 synthetic trajectory expectations
+  judge_calibration_synthetic.json   6 synthetic judge calibration items + 2 pairwise cases
+baseline.json                        Committed production-pipeline RAG baseline (2026-12-15, n=25)
+tests/                               97 unit tests (offline; zero live API calls)
+.github/workflows/eval.yml           CI: 97 unit tests + offline RAG & agent demos + budget/regression gates
 ```
 
 ---
@@ -232,9 +342,11 @@ class MyRAGAdapter(Adapter):
 
 ---
 
-## Regression Gate Tolerances
+## Regression Gate & Budget Tolerances
 
-Default thresholds (configurable via CLI flags or `GateThresholds`):
+Default relative tolerances and optional absolute budgets (configurable via CLI flags or `GateThresholds`):
+
+### Relative Regression Checks
 
 | Check | Tolerance |
 |---|---|
@@ -243,13 +355,29 @@ Default thresholds (configurable via CLI flags or `GateThresholds`):
 | Refusal accuracy drop | any drop fails |
 | P95 latency rise | `> 25%` fails (ignored below 50 ms floor) |
 | Mean cost rise | `> 25%` fails |
+| Tool F1 drop | `> 0.02` fails |
+| Sequence match drop | `> 0.02` fails |
+| Argument accuracy drop | `> 0.02` fails |
+| Task completed drop | `> 0.02` fails |
+| Redundant call rate rise | `> 0.05` fails |
+| Judge mean score drop | `> 0.02` fails |
+| Pass rate drop | optional (`--max-pass-rate-drop`) |
+
+### Absolute Budgets (Optional)
+
+| Flag / Field | Description |
+|---|---|
+| `--max-p95-latency-ms` / `max_p95_latency_ms` | Maximum allowed P95 latency (ms) |
+| `--max-mean-latency-ms` / `max_mean_latency_ms` | Maximum allowed mean latency (ms) |
+| `--max-mean-cost-usd` / `max_mean_cost_usd` | Maximum allowed mean cost per query/trace (USD) |
+| `--max-total-cost-usd` / `max_total_cost_usd` | Maximum allowed total run cost (USD) |
+| `min_judge_kappa` | Minimum required `judge_cohens_kappa` |
 
 ---
 
 ## Roadmap
 
-- LLM-as-judge faithfulness / answer-relevance scoring adapter
-- Per-tag metric breakdowns in CLI and HTML reports (`exact-citation` vs `doctrinal` vs `refusal`)
+- Per-tag metric breakdowns in CLI and HTML/Markdown reports (`exact-citation` vs `doctrinal` vs `refusal`)
 - Concurrent / async dataset runner for faster multi-query sweeps
 - Token usage passthrough once `HybridSearchResponse` exposes Gemini `usageMetadata`
 - OpenTelemetry trace exporter
